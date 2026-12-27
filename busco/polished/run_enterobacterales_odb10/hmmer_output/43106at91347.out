@@ -1,0 +1,15 @@
+#                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_38_pilon:72808-73875|-  -            356 43106at91347         -            294  2.6e-146  484.4   7.5   1   1  2.8e-148  7.5e-145  479.6   7.5     1   293     6   346     6   347 0.89 contig_38_pilon_71 # 72808 # 73875 # -1 # ID=28_71;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.559
+contig_2_pilon:459924-460919|- -            332 43106at91347         -            294     0.011   13.0   0.0   1   1   6.1e-06     0.016   12.4   0.0    60   108    19    68     6    76 0.86 contig_2_pilon_427 # 459924 # 460919 # -1 # ID=12_427;partial=00;start_type=GTG;rbs_motif=AGGA/GGAG/GAGG;rbs_spacer=11-12bp;gc_cont=0.524
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/43106at91347.hmm
+# Target file:     ../busco/polished/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ../busco/polished/run_enterobacterales_odb10/hmmer_output/43106at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/43106at91347.hmm ../busco/polished/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/polished_flye
+# Date:            Sat Dec 26 19:15:48 2026
+# [ok]

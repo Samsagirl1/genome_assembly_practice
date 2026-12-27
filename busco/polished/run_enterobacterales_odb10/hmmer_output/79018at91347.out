@@ -1,0 +1,14 @@
+#                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_2_pilon:619852-620310|- -            153 79018at91347         -            125   1.4e-54  181.5   0.0   1   1   5.3e-58   2.8e-54  180.5   0.0     1   125     1   150     1   150 0.93 contig_2_pilon_570 # 619852 # 620310 # -1 # ID=12_570;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.542
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/79018at91347.hmm
+# Target file:     ../busco/polished/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ../busco/polished/run_enterobacterales_odb10/hmmer_output/79018at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/79018at91347.hmm ../busco/polished/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/polished_flye
+# Date:            Sat Dec 26 19:15:53 2026
+# [ok]

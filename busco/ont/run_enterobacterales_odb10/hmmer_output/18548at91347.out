@@ -1,0 +1,16 @@
+#                                                                                 --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name             accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#     ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_14:127942-128679|- -            246 18548at91347         -            364  1.8e-107  358.3   0.0   1   1  8.8e-111  2.5e-107  357.8   0.0     1   199    24   236    24   242 0.94 contig_14_212 # 127942 # 128679 # -1 # ID=6_212;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.537
+contig_14:127577-127969|- -            131 18548at91347         -            364   3.2e-47  160.0   0.0   1   1   1.2e-50   3.3e-47  160.0   0.0   202   299     2   106     1   127 0.92 contig_14_211 # 127577 # 127969 # -1 # ID=6_211;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.545
+contig_14:127344-127586|- -             81 18548at91347         -            364   6.5e-12   43.9   0.0   1   1   2.5e-15   7.2e-12   43.7   0.0   307   363     1    63     1    64 0.88 contig_14_210 # 127344 # 127586 # -1 # ID=6_210;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.543
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/18548at91347.hmm
+# Target file:     ./busco/ont/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ./busco/ont/run_enterobacterales_odb10/hmmer_output/18548at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/18548at91347.hmm ./busco/ont/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:42:45 2026
+# [ok]

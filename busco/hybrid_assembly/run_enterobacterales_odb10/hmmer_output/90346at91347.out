@@ -1,0 +1,15 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+2:276284-276496|-    -             71 90346at91347         -             65   3.5e-41  137.3   1.6   1   1   1.6e-44   3.9e-41  137.1   1.6     1    65     1    66     1    66 0.98 2_243 # 276284 # 276496 # -1 # ID=2_243;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.502
+1:463291-463557|-    -             89 90346at91347         -             65   2.3e-15   54.5   0.0   1   1   8.6e-17   2.1e-13   48.3   0.0     1    63     2    78     2    80 0.82 1_422 # 463291 # 463557 # -1 # ID=1_422;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.457
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/90346at91347.hmm
+# Target file:     busco/hybrid_assembly/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout busco/hybrid_assembly/run_enterobacterales_odb10/hmmer_output/90346at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/90346at91347.hmm busco/hybrid_assembly/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sun Dec 27 14:50:36 2026
+# [ok]

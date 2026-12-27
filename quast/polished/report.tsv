@@ -1,0 +1,23 @@
+Assembly	polished
+# contigs (>= 0 bp)	40
+# contigs (>= 1000 bp)	40
+# contigs (>= 5000 bp)	36
+# contigs (>= 10000 bp)	28
+# contigs (>= 25000 bp)	19
+# contigs (>= 50000 bp)	15
+Total length (>= 0 bp)	5225504
+Total length (>= 1000 bp)	5225504
+Total length (>= 5000 bp)	5213753
+Total length (>= 10000 bp)	5150288
+Total length (>= 25000 bp)	4996142
+Total length (>= 50000 bp)	4847937
+# contigs	40
+Largest contig	1265290
+Total length	5225504
+GC (%)	50.76
+N50	460344
+N90	77375
+auN	584539.4
+L50	4
+L90	14
+# N's per 100 kbp	0.00

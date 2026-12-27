@@ -1,0 +1,4 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR12337262_1	/home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/qc/SRR12337262_1_fastqc.zip
+FastQC	all_sections	SRR12337263_1	/home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/qc/SRR12337263_1_fastqc.zip
+FastQC	all_sections	SRR12337263_2	/home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/qc/SRR12337263_2_fastqc.zip

@@ -1,0 +1,24 @@
+#                                                                                --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name            accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#    ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_2:550144-551730|+ -            529 5022at91347          -            640    1e-209  696.8   1.8   1   2  2.6e-165  2.8e-162  540.2   0.6   258   551    24   323    18   338 0.91 contig_2_886 # 550144 # 551730 # 1 # ID=12_886;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.556
+contig_2:550144-551730|+ -            529 5022at91347          -            640    1e-209  696.8   1.8   2   2   5.1e-49   5.5e-46  155.9   0.0   551   640   438   528   411   528 0.92 contig_2_886 # 550144 # 551730 # 1 # ID=12_886;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.556
+contig_2:549391-549855|+ -            155 5022at91347          -            640   7.9e-68  228.1   5.9   1   1   8.7e-71   9.4e-68  227.8   5.9    25   133     1   111     1   119 0.98 contig_2_884 # 549391 # 549855 # 1 # ID=12_884;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.551
+contig_2:549813-550184|+ -            124 5022at91347          -            640   3.4e-54  183.1   0.1   1   1   3.7e-57     4e-54  182.8   0.1   136   240     1   117     1   122 0.95 contig_2_885 # 549813 # 550184 # 1 # ID=12_885;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.513
+contig_1:447704-447970|+ -             89 5022at91347          -            640   3.7e-24   83.8   0.0   1   1     4e-27   4.3e-24   83.6   0.0     1    85     1    83     1    86 0.93 contig_1_765 # 447704 # 447970 # 1 # ID=1_765;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.543
+contig_1:448857-449099|+ -             81 5022at91347          -            640   2.8e-23   80.9   0.0   1   1   2.7e-26   2.9e-23   80.9   0.0   352   414     3    65     1    76 0.90 contig_1_767 # 448857 # 449099 # 1 # ID=1_767;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.560
+contig_1:448042-448875|+ -            278 5022at91347          -            640   3.7e-21   73.9   0.0   1   2    0.0038       4.1    4.4   0.0   116   133     1    18     1    39 0.88 contig_1_766 # 448042 # 448875 # 1 # ID=1_766;partial=00;start_type=GTG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.541
+contig_1:448042-448875|+ -            278 5022at91347          -            640   3.7e-21   73.9   0.0   2   2   2.8e-22     3e-19   67.6   0.0   133   345    48   271    41   275 0.85 contig_1_766 # 448042 # 448875 # 1 # ID=1_766;partial=00;start_type=GTG;rbs_motif=GGxGG;rbs_spacer=5-10bp;gc_cont=0.541
+contig_1:449063-449407|+ -            115 5022at91347          -            640   1.5e-19   68.6   0.1   1   2   3.6e-22   3.9e-19   67.2   0.0   419   509     1    89     1   101 0.89 contig_1_768 # 449063 # 449407 # 1 # ID=1_768;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.516
+contig_1:449063-449407|+ -            115 5022at91347          -            640   1.5e-19   68.6   0.1   2   2      0.08        86   -0.0   0.0   560   580    94   113    86   114 0.68 contig_1_768 # 449063 # 449407 # 1 # ID=1_768;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.516
+contig_1:449404-449592|+ -             63 5022at91347          -            640   3.1e-05   21.3   1.1   1   1   2.9e-08   3.1e-05   21.3   1.1   582   632     1    55     1    62 0.82 contig_1_769 # 449404 # 449592 # 1 # ID=1_769;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.524
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/5022at91347.hmm
+# Target file:     ./busco/ont/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ./busco/ont/run_enterobacterales_odb10/hmmer_output/5022at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/5022at91347.hmm ./busco/ont/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:42:49 2026
+# [ok]

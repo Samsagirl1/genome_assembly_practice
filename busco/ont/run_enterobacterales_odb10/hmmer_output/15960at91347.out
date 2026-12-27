@@ -1,0 +1,19 @@
+#                                                                                --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name            accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#    ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_2:516066-517076|+ -            337 15960at91347         -            495  1.7e-107  359.3   1.6   1   2   5.1e-57   8.9e-54  182.1   0.9    46   171    11   168     6   176 0.85 contig_2_826 # 516066 # 517076 # 1 # ID=12_826;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.537
+contig_2:516066-517076|+ -            337 15960at91347         -            495  1.7e-107  359.3   1.6   2   2   1.6e-54   2.8e-51  173.8   0.0   164   279   181   312   175   321 0.88 contig_2_826 # 516066 # 517076 # 1 # ID=12_826;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.537
+contig_2:517052-517735|+ -            228 15960at91347         -            495  3.3e-104  348.4   2.0   1   1  5.1e-107  8.8e-104  347.0   2.0   298   495     2   227     1   227 0.92 contig_2_827 # 517052 # 517735 # 1 # ID=12_827;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.539
+contig_1:335394-336548|- -            385 15960at91347         -            495   6.4e-08   30.8   0.0   1   1   4.7e-11   8.2e-08   30.5   0.0   183   419    16   285     8   326 0.71 contig_1_577 # 335394 # 336548 # -1 # ID=1_577;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.566
+contig_48:2992-3606|+    -            205 15960at91347         -            495    0.0058   14.5   0.0   1   1     5e-06    0.0087   13.9   0.0   256   344   105   193    95   200 0.74 contig_48_5 # 2992 # 3606 # 1 # ID=37_5;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.473
+contig_4:7879-8460|-     -            194 15960at91347         -            495    0.0058   14.5   0.2   1   1   4.6e-06    0.0079   14.0   0.2   252   325    88   163     6   186 0.73 contig_4_13 # 7879 # 8460 # -1 # ID=29_13;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.435
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/15960at91347.hmm
+# Target file:     ./busco/ont/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ./busco/ont/run_enterobacterales_odb10/hmmer_output/15960at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/15960at91347.hmm ./busco/ont/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:42:44 2026
+# [ok]

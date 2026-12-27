@@ -1,0 +1,22 @@
+#                                                                               --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name           accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#   ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_13:33939-35057|+ -            373 48197at91347         -            361  4.5e-149  495.1   0.0   1   1  2.3e-151  5.1e-148  491.7   0.0    44   360     1   363     1   364 0.89 contig_13_59 # 33939 # 35057 # 1 # ID=5_59;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.561
+contig_38:75264-76580|- -            439 48197at91347         -            361    0.0099   13.7   0.5   1   2   0.00014      0.31    8.8   0.5    32    73    93   136    81   139 0.78 contig_38_128 # 75264 # 76580 # -1 # ID=28_128;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.554
+contig_38:75264-76580|- -            439 48197at91347         -            361    0.0099   13.7   0.5   2   2      0.01        23    2.6   0.0   118   196   142   218   138   244 0.81 contig_38_128 # 75264 # 76580 # -1 # ID=28_128;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.554
+contig_38:71432-72907|- -            492 48197at91347         -            361     0.017   12.9   0.0   1   2   0.00061       1.3    6.7   0.0    43    69   120   146    96   150 0.79 contig_38_124 # 71432 # 72907 # -1 # ID=28_124;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.551
+contig_38:71432-72907|- -            492 48197at91347         -            361     0.017   12.9   0.0   2   2    0.0052        11    3.6   0.0   149   171   186   208   175   213 0.80 contig_38_124 # 71432 # 72907 # -1 # ID=28_124;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.551
+contig_38:79310-80500|- -            397 48197at91347         -            361     0.054   11.3   2.2   1   4      0.02        43    1.7   0.0   251   319    27    97    19   108 0.81 contig_38_135 # 79310 # 80500 # -1 # ID=28_135;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.572
+contig_38:79310-80500|- -            397 48197at91347         -            361     0.054   11.3   2.2   2   4    0.0021       4.6    4.9   0.9    45    61   112   128    92   140 0.87 contig_38_135 # 79310 # 80500 # -1 # ID=28_135;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.572
+contig_38:79310-80500|- -            397 48197at91347         -            361     0.054   11.3   2.2   3   4      0.83   1.8e+03   -3.6   0.0   153   168   202   217   198   222 0.85 contig_38_135 # 79310 # 80500 # -1 # ID=28_135;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.572
+contig_38:79310-80500|- -            397 48197at91347         -            361     0.054   11.3   2.2   4   4     0.022        48    1.6   0.0   252   285   340   377   308   384 0.76 contig_38_135 # 79310 # 80500 # -1 # ID=28_135;partial=00;start_type=GTG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.572
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/48197at91347.hmm
+# Target file:     ./busco/ont/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ./busco/ont/run_enterobacterales_odb10/hmmer_output/48197at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/48197at91347.hmm ./busco/ont/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:42:49 2026
+# [ok]

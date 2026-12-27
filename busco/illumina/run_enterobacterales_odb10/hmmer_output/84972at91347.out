@@ -1,0 +1,15 @@
+#                                                                                                         --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                     accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                             ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+NODE_8_length_115825_cov_11.682396:21255-21569|+  -            105 84972at91347         -             92   1.1e-37  126.4   0.0   1   1   4.8e-41   1.2e-37  126.2   0.0     1    90     1    99     1   101 0.89 NODE_8_length_115825_cov_11.682396_23 # 21255 # 21569 # 1 # ID=8_23;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.486
+NODE_12_length_103207_cov_11.769108:84766-85035|+ -             90 84972at91347         -             92   3.5e-09   35.0   0.0   1   1   1.6e-12   4.2e-09   34.8   0.0    28    84    24    84     2    88 0.83 NODE_12_length_103207_cov_11.769108_80 # 84766 # 85035 # 1 # ID=12_80;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.504
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/84972at91347.hmm
+# Target file:     busco/illumina/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout busco/illumina/run_enterobacterales_odb10/hmmer_output/84972at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/84972at91347.hmm busco/illumina/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:39:56 2026
+# [ok]

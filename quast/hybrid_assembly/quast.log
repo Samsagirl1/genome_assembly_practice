@@ -1,0 +1,61 @@
+/home/samsagirl/miniforge3/envs/genome_assembly/bin/quast ./hybrid_assembly/assembly.fasta -o ./quast/hybrid_assembly/ -t 4
+
+Version: 5.3.0
+
+System information:
+  OS: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43 (linux_64)
+  Python version: 3.12.3
+  CPUs number: 4
+
+Started: 2026-12-27 14:39:30
+
+Logging to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/quast.log
+
+CWD: /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+Main parameters: 
+  MODE: default, threads: 4, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Contigs:
+  Pre-processing...
+  ./hybrid_assembly/assembly.fasta ==> assembly
+
+2026-12-27 14:39:30
+Running Basic statistics processor...
+  Contig files: 
+    assembly
+  Calculating N50 and L50...
+    assembly, N50 = 1321690, L50 = 2, auN = 1093820.4, Total length = 5202165, GC % = 50.68, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/basic_stats/Nx_plot.pdf
+  Drawing cumulative plot...
+    saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/basic_stats/GC_content_plot.pdf
+  Drawing assembly GC content plot...
+    saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/basic_stats/assembly_GC_content_plot.pdf
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-12-27 14:39:30
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2026-12-27 14:39:31
+RESULTS:
+  Text versions of total report are saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/report.html
+  PDF version (tables and plots) is saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/report.pdf
+  Icarus (contig browser) is saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/icarus.html
+  Log is saved to /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/quast/hybrid_assembly/quast.log
+
+Finished: 2026-12-27 14:39:31
+Elapsed time: 0:00:00.970024
+NOTICEs: 1; WARNINGs: 1; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

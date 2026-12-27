@@ -1,0 +1,17 @@
+#                                                                                 --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name             accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#     ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_33:156848-157867|+ -            340 8345at91347          -            564  1.7e-174  580.7   0.1   1   1  1.6e-177  3.4e-174  579.7   0.1   266   563     3   331     1   332 0.92 contig_33_288 # 156848 # 157867 # 1 # ID=24_288;partial=00;start_type=GTG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.499
+contig_33:156310-156795|+ -            162 8345at91347          -            564     1e-34  119.2   0.2   1   1   6.3e-38   1.4e-34  118.8   0.2   106   196     7   112     2   123 0.87 contig_33_287 # 156310 # 156795 # 1 # ID=24_287;partial=00;start_type=ATG;rbs_motif=GGA/GAG/AGG;rbs_spacer=5-10bp;gc_cont=0.498
+contig_3:41404-42666|+    -            421 8345at91347          -            564   1.5e-09   36.1   0.0   1   1     1e-12   2.2e-09   35.6   0.0   252   365     8   121     2   141 0.85 contig_3_64 # 41404 # 42666 # 1 # ID=20_64;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.549
+contig_33:155941-156090|+ -             50 8345at91347          -            564    0.0043   14.8   0.0   1   1     2e-06    0.0043   14.8   0.0     1    28     1    31     1    47 0.88 contig_33_286 # 155941 # 156090 # 1 # ID=24_286;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.540
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/8345at91347.hmm
+# Target file:     ./busco/ont/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ./busco/ont/run_enterobacterales_odb10/hmmer_output/8345at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/8345at91347.hmm ./busco/ont/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:42:53 2026
+# [ok]

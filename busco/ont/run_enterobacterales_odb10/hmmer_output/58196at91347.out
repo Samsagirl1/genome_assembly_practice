@@ -1,0 +1,22 @@
+#                                                                                 --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name             accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#     ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_1:116525-117190|+  -            222 58196at91347         -            205  2.3e-106  352.7   0.0   1   1  1.9e-109  2.8e-106  352.4   0.0     1   197     1   206     1   215 0.94 contig_1_203 # 116525 # 117190 # 1 # ID=1_203;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.508
+contig_2:78184-78687|+    -            168 58196at91347         -            205   1.5e-31  108.4   0.0   1   1   1.2e-34   1.7e-31  108.2   0.0    62   202     1   144     1   147 0.93 contig_2_146 # 78184 # 78687 # 1 # ID=12_146;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.490
+contig_19:8276-8908|+     -            211 58196at91347         -            205   8.9e-30  102.6   0.0   1   1   6.9e-33     1e-29  102.4   0.0     5   202     2   206     1   209 0.88 contig_19_18 # 8276 # 8908 # 1 # ID=11_18;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.558
+contig_2:78014-78184|+    -             57 58196at91347         -            205   2.3e-07   29.4   0.0   1   1   1.6e-10   2.3e-07   29.4   0.0    21    54    13    46     2    51 0.87 contig_2_145 # 78014 # 78184 # 1 # ID=12_145;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.462
+contig_38:55785-56063|+   -             93 58196at91347         -            205    0.0019   16.6   0.1   1   2     0.054        78    1.5   0.0    20    33    18    31     7    36 0.71 contig_38_96 # 55785 # 56063 # 1 # ID=28_96;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.505
+contig_38:55785-56063|+   -             93 58196at91347         -            205    0.0019   16.6   0.1   2   2   1.1e-05     0.016   13.5   0.0   150   191    36    77    33    90 0.90 contig_38_96 # 55785 # 56063 # 1 # ID=28_96;partial=00;start_type=TTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.505
+contig_13:375625-376218|- -            198 58196at91347         -            205     0.023   13.1   0.5   1   3   0.00023      0.33    9.3   0.0   160   199    23    63    12    67 0.83 contig_13_611 # 375625 # 376218 # -1 # ID=5_611;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.569
+contig_13:375625-376218|- -            198 58196at91347         -            205     0.023   13.1   0.5   2   3      0.37   5.4e+02   -1.2   0.0   185   201   128   144   116   148 0.79 contig_13_611 # 375625 # 376218 # -1 # ID=5_611;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.569
+contig_13:375625-376218|- -            198 58196at91347         -            205     0.023   13.1   0.5   3   3     0.086   1.2e+02    0.8   0.1   163   201   149   188   142   191 0.82 contig_13_611 # 375625 # 376218 # -1 # ID=5_611;partial=00;start_type=GTG;rbs_motif=None;rbs_spacer=None;gc_cont=0.569
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/58196at91347.hmm
+# Target file:     ./busco/ont/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ./busco/ont/run_enterobacterales_odb10/hmmer_output/58196at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/58196at91347.hmm ./busco/ont/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:42:50 2026
+# [ok]

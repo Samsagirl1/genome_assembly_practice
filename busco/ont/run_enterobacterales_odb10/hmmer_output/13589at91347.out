@@ -1,0 +1,22 @@
+#                                                                                 --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name             accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#     ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_2:503963-505402|+  -            480 13589at91347         -            522  3.7e-246  816.7   0.0   1   1  4.5e-249  5.5e-246  816.1   0.0     1   416     7   456     7   470 0.94 contig_2_809 # 503963 # 505402 # 1 # ID=12_809;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.547
+contig_2:505444-505719|+  -             92 13589at91347         -            522     7e-13   47.0   0.2   1   2     0.011        13    3.2   0.0   435   447    16    28     3    34 0.84 contig_2_810 # 505444 # 505719 # 1 # ID=12_810;partial=00;start_type=GTG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.511
+contig_2:505444-505719|+  -             92 13589at91347         -            522     7e-13   47.0   0.2   2   2   1.5e-14   1.9e-11   42.3   0.1   444   479    43    78    36    81 0.92 contig_2_810 # 505444 # 505719 # 1 # ID=12_810;partial=00;start_type=GTG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.511
+contig_14:889516-891813|- -            766 13589at91347         -            522    0.0053   14.4   1.0   1   2   0.00027      0.33    8.5   0.1     1    30   457   486   457   494 0.91 contig_14_1480 # 889516 # 891813 # -1 # ID=6_1480;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.522
+contig_14:889516-891813|- -            766 13589at91347         -            522    0.0053   14.4   1.0   2   2    0.0043       5.3    4.5   0.1     3    29   602   628   600   636 0.86 contig_14_1480 # 889516 # 891813 # -1 # ID=6_1480;partial=00;start_type=ATG;rbs_motif=GGAGG;rbs_spacer=5-10bp;gc_cont=0.522
+contig_38:41144-41422|-   -             93 13589at91347         -            522     0.008   13.8   0.1   1   1   6.7e-06    0.0083   13.8   0.1     2    58     8    67     7    83 0.72 contig_38_76 # 41144 # 41422 # -1 # ID=28_76;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.509
+contig_36:33324-33512|+   -             63 13589at91347         -            522     0.012   13.3   0.3   1   1     1e-05     0.012   13.2   0.3     1    44     4    46     4    53 0.82 contig_36_52 # 33324 # 33512 # 1 # ID=26_52;partial=00;start_type=GTG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.534
+contig_31:89102-90253|-   -            384 13589at91347         -            522     0.032   11.8   0.1   1   1   3.7e-05     0.045   11.3   0.1     2    30     6    34     5    41 0.93 contig_31_143 # 89102 # 90253 # -1 # ID=22_143;partial=00;start_type=ATG;rbs_motif=3Base/5BMM;rbs_spacer=13-15bp;gc_cont=0.552
+contig_38:131884-132684|- -            267 13589at91347         -            522     0.054   11.1   0.3   1   1   7.4e-05     0.091   10.3   0.3     1    30     6    35     6    45 0.92 contig_38_234 # 131884 # 132684 # -1 # ID=28_234;partial=00;start_type=ATG;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.542
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/13589at91347.hmm
+# Target file:     ./busco/ont/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ./busco/ont/run_enterobacterales_odb10/hmmer_output/13589at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/13589at91347.hmm ./busco/ont/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly
+# Date:            Sat Dec 26 17:42:44 2026
+# [ok]

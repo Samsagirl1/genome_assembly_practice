@@ -1,0 +1,16 @@
+#                                                                                         --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                     accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#             ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+contig_1_pilon:287778-288047|+    -             90 90110at91347         -             70   7.3e-35  117.3   0.0   1   1   5.4e-38   9.5e-35  117.0   0.0     4    70    17    86    10    86 0.91 contig_1_pilon_301 # 287778 # 288047 # 1 # ID=1_301;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.504
+contig_14_pilon:1061253-1061567|- -            105 90110at91347         -             70   2.3e-11   42.0   0.0   1   1   1.7e-14   3.1e-11   41.6   0.0    11    66    30    86    26    90 0.89 contig_14_pilon_1063 # 1061253 # 1061567 # -1 # ID=6_1063;partial=00;start_type=ATG;rbs_motif=AGGAG;rbs_spacer=5-10bp;gc_cont=0.483
+contig_13_pilon:88573-88839|+     -             89 90110at91347         -             70     0.028   12.9   0.0   1   1   2.8e-05     0.049   12.1   0.0    45    69    55    82    47    83 0.79 contig_13_pilon_90 # 88573 # 88839 # 1 # ID=5_90;partial=00;start_type=ATG;rbs_motif=AGGA;rbs_spacer=5-10bp;gc_cont=0.464
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/90110at91347.hmm
+# Target file:     ../busco/polished/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout ../busco/polished/run_enterobacterales_odb10/hmmer_output/90110at91347.out --cpu 1 /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/90110at91347.hmm ../busco/polished/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/polished_flye
+# Date:            Sat Dec 26 19:15:54 2026
+# [ok]

@@ -1,0 +1,444 @@
+# BUSCO version is: 6.1.0 
+# The lineage dataset is: enterobacterales_odb10 (Creation date: 2024-01-08, number of genomes: 212, number of BUSCOs: 440)
+# Busco id	Status	Sequence	Gene Start	Gene End	Strand	Score	Length	OrthoDB url	Description
+312at91347	Missing
+373at91347	Missing
+854at91347	Missing
+1674at91347	Missing
+2121at91347	Fragmented	contig_32	26263	27108	+	473.8	252	https://v10-1.orthodb.org/?query=2121at91347	DNA topoisomerase I, type IA
+2325at91347	Fragmented	contig_4	19903	18869	-	359.4	274	https://v10-1.orthodb.org/?query=2325at91347	UvrD-like DNA helicase, C-terminal
+2605at91347	Complete	contig_3	54706	51329	-	1608.1	925	https://v10-1.orthodb.org/?query=2605at91347	DNA-directed DNA polymerase
+2659at91347	Fragmented	contig_38	45597	43534	-	1145.3	600	https://v10-1.orthodb.org/?query=2659at91347	Pyruvate dehydrogenase E1 component
+3039at91347	Complete	contig_13	65911	68274	+	1094.8	618	https://v10-1.orthodb.org/?query=3039at91347	NADH-quinone oxidoreductase
+3084at91347	Missing
+3734at91347	Missing
+4210at91347	Missing
+4269at91347	Fragmented	contig_2	290828	291601	+	355.3	232	https://v10-1.orthodb.org/?query=4269at91347	Primosomal protein N'
+4411at91347	Missing
+4459at91347	Fragmented	contig_38	120163	121557	+	442.6	369	https://v10-1.orthodb.org/?query=4459at91347	Organic solvent tolerance-like, N-terminal
+4673at91347	Fragmented	contig_13	279839	279324	-	302.6	155	https://v10-1.orthodb.org/?query=4673at91347	Methionine--tRNA ligase
+4867at91347	Missing
+5022at91347	Missing
+5062at91347	Fragmented	contig_38	153179	152034	-	492.3	305	https://v10-1.orthodb.org/?query=5062at91347	Isoleucine--tRNA ligase
+5072at91347	Fragmented	contig_2	136488	134038	-	788.0	578	https://v10-1.orthodb.org/?query=5072at91347	2-oxoglutarate dehydrogenase E1 component
+5392at91347	Missing
+5537at91347	Complete	contig_2	415089	413140	-	911.1	525	https://v10-1.orthodb.org/?query=5537at91347	5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase
+6335at91347	Fragmented	contig_14	1063907	1065268	+	863.4	428	https://v10-1.orthodb.org/?query=6335at91347	Cytochrome c oxidase subunit I
+6493at91347	Fragmented	contig_31	118396	116993	-	628.7	368	https://v10-1.orthodb.org/?query=6493at91347	DNA mismatch repair protein MutS
+6639at91347	Fragmented	contig_1	309286	310599	+	753.4	410	https://v10-1.orthodb.org/?query=6639at91347	Translation initiation factor IF-2
+6839at91347	Missing
+6990at91347	Fragmented	contig_38	4308	2914	-	730.3	406	https://v10-1.orthodb.org/?query=6990at91347	Penicillin-binding protein 1B
+7453at91347	Fragmented	contig_31	151460	152995	+	781.6	409	https://v10-1.orthodb.org/?query=7453at91347	Alanine--tRNA ligase
+7906at91347	Fragmented	contig_13	62644	63831	+	821.0	375	https://v10-1.orthodb.org/?query=7906at91347	NADH-quinone oxidoreductase subunit C/D
+8198at91347	Fragmented	contig_2	360765	359512	-	656.2	369	https://v10-1.orthodb.org/?query=8198at91347	DNA polymerase I
+8345at91347	Fragmented	contig_33	156848	157867	+	580.7	298	https://v10-1.orthodb.org/?query=8345at91347	Threonine--tRNA ligase
+8636at91347	Fragmented	contig_14	818738	817482	-	601.9	356	https://v10-1.orthodb.org/?query=8636at91347	Glutamine--tRNA ligase
+8822at91347	Fragmented	contig_33	160561	162147	+	531.2	417	https://v10-1.orthodb.org/?query=8822at91347	Phenylalanine--tRNA ligase beta subunit
+9070at91347	Fragmented	contig_2	205715	206560	+	419.8	234	https://v10-1.orthodb.org/?query=9070at91347	Methylglyoxal synthase-like domain
+9079at91347	Fragmented	contig_3	41404	42666	+	552.9	362	https://v10-1.orthodb.org/?query=9079at91347	Proline--tRNA ligase
+9375at91347	Fragmented	contig_14	108932	107670	-	503.8	323	https://v10-1.orthodb.org/?query=9375at91347	GMP synthase
+9490at91347	Missing
+9913at91347	Missing
+10523at91347	Fragmented	contig_14	496350	495145	-	624.3	335	https://v10-1.orthodb.org/?query=10523at91347	ABC transporter type 1, transmembrane domain
+10905at91347	Missing
+11158at91347	Missing
+11276at91347	Missing
+11342at91347	Fragmented	contig_14	188519	187386	-	515.5	312	https://v10-1.orthodb.org/?query=11342at91347	Elongation factor 4
+11564at91347	Complete	contig_32	42175	40391	-	769.0	484	https://v10-1.orthodb.org/?query=11564at91347	Exoribonuclease 2
+12067at91347	Missing
+12072at91347	Fragmented	contig_1	316021	317007	+	544.2	276	https://v10-1.orthodb.org/?query=12072at91347	ATP-dependent RNA helicase DeaD
+12374at91347	Missing
+12745at91347	Missing
+12922at91347	Fragmented	contig_13	71038	72033	+	556.0	292	https://v10-1.orthodb.org/?query=12922at91347	NADH-plastoquinone oxidoreductase, chain 5
+13022at91347	Fragmented	contig_13	387550	386852	-	249.9	180	https://v10-1.orthodb.org/?query=13022at91347	Exodeoxyribonuclease I
+13051at91347	Fragmented	contig_18	9873	11093	+	777.7	381	https://v10-1.orthodb.org/?query=13051at91347	GroEL-like apical domain superfamily
+13068at91347	Fragmented	contig_3	60796	59576	-	387.2	290	https://v10-1.orthodb.org/?query=13068at91347	Outer membrane protein assembly factor BamA
+13089at91347	Missing
+13521at91347	Missing
+13589at91347	Fragmented	contig_2	503963	505402	+	816.7	416	https://v10-1.orthodb.org/?query=13589at91347	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+13669at91347	Fragmented	contig_14	125055	124411	-	197.9	143	https://v10-1.orthodb.org/?query=13669at91347	GTPase Der
+14646at91347	Complete	contig_2	476142	474241	-	915.0	523	https://v10-1.orthodb.org/?query=14646at91347	Dihydroxy-acid dehydratase
+15307at91347	Missing
+15629at91347	Fragmented	contig_4	26997	25414	-	663.9	457	https://v10-1.orthodb.org/?query=15629at91347	exonuclease V subunit gamma
+15960at91347	Missing
+16772at91347	Missing
+16784at91347	Complete	contig_31	156843	158309	+	653.8	378	https://v10-1.orthodb.org/?query=16784at91347	Glutamate--cysteine ligase
+16910at91347	Missing
+17229at91347	Fragmented	contig_4	42912	42349	-	255.3	158	https://v10-1.orthodb.org/?query=17229at91347	Diaminopimelate decarboxylase
+17277at91347	Complete	contig_14	1056873	1055857	-	520.5	283	https://v10-1.orthodb.org/?query=17277at91347	Zinc finger, ClpX C4-type
+17608at91347	Fragmented	contig_2	546181	547116	+	574.1	291	https://v10-1.orthodb.org/?query=17608at91347	Chromosomal replication initiator protein DnaA
+17649at91347	Complete	contig_2	512208	513608	+	792.7	399	https://v10-1.orthodb.org/?query=17649at91347	ATPase, F1/V1/A1 complex, alpha/beta subunit, N-terminal domain
+17778at91347	Fragmented	contig_2	256686	255940	-	460.0	223	https://v10-1.orthodb.org/?query=17778at91347	Argininosuccinate lyase
+17858at91347	Fragmented	contig_2	173739	172735	-	535.9	282	https://v10-1.orthodb.org/?query=17858at91347	Glucose-6-phosphate isomerase
+18389at91347	Fragmented	contig_13	50214	49024	-	660.3	350	https://v10-1.orthodb.org/?query=18389at91347	Phosphate acetyltransferase
+18497at91347	Fragmented	contig_24	121639	120764	-	496.5	265	https://v10-1.orthodb.org/?query=18497at91347	Cardiolipin synthase A
+18548at91347	Fragmented	contig_14	128679	127942	-	358.3	199	https://v10-1.orthodb.org/?query=18548at91347	Histidine--tRNA ligase
+18659at91347	Missing
+18707at91347	Missing
+19149at91347	Complete	contig_14	1088122	1086995	-	668.8	341	https://v10-1.orthodb.org/?query=19149at91347	Queuine tRNA-ribosyltransferase
+19201at91347	Complete	contig_38	72907	71432	-	678.9	405	https://v10-1.orthodb.org/?query=19201at91347	UDP-N-acetylmuramate--L-alanine ligase
+19461at91347	Complete	contig_14	960432	959047	-	646.7	386	https://v10-1.orthodb.org/?query=19461at91347	Cysteine--tRNA ligase
+19548at91347	Missing
+19553at91347	Complete	contig_38	69690	68689	-	540.4	292	https://v10-1.orthodb.org/?query=19553at91347	Cell division protein FtsA
+19608at91347	Missing
+19761at91347	Complete	contig_1	182050	183381	+	666.8	371	https://v10-1.orthodb.org/?query=19761at91347	Protein translocase subunit SecY
+19976at91347	Missing
+20568at91347	Complete	contig_2	544138	542705	-	516.9	349	https://v10-1.orthodb.org/?query=20568at91347	Membrane protein insertase YidC
+20637at91347	Complete	contig_1	242214	243632	+	759.7	414	https://v10-1.orthodb.org/?query=20637at91347	Metalloprotease TldD/PmbA
+20863at91347	Missing
+20969at91347	Missing
+21870at91347	Complete	contig_14	356713	355571	-	592.6	351	https://v10-1.orthodb.org/?query=21870at91347	Probable lipid II flippase MurJ
+21912at91347	Missing
+22092at91347	Fragmented	contig_38	178477	177464	-	489.1	273	https://v10-1.orthodb.org/?query=22092at91347	Threonine synthase
+22118at91347	Fragmented	contig_2	295005	295793	+	489.5	247	https://v10-1.orthodb.org/?query=22118at91347	ATP-dependent protease ATPase subunit HslU
+22142at91347	Complete	contig_13	654932	653421	-	781.1	420	https://v10-1.orthodb.org/?query=22142at91347	Arginine--tRNA ligase
+22239at91347	Fragmented	contig_14	839592	840599	+	499.9	268	https://v10-1.orthodb.org/?query=22239at91347	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+22268at91347	Fragmented	contig_14	229451	228429	-	522.5	306	https://v10-1.orthodb.org/?query=22268at91347	Signal recognition particle protein
+22626at91347	Fragmented	contig_37	56440	55565	-	350.2	224	https://v10-1.orthodb.org/?query=22626at91347	Glycine--tRNA ligase beta subunit
+23148at91347	Complete	contig_14	1052654	1050957	-	656.5	478	https://v10-1.orthodb.org/?query=23148at91347	Peptidylprolyl isomerase
+23303at91347	Missing
+23619at91347	Fragmented	contig_14	723511	724404	+	447.8	243	https://v10-1.orthodb.org/?query=23619at91347	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+23866at91347	Complete	contig_38	10245	11609	+	652.0	364	https://v10-1.orthodb.org/?query=23866at91347	Polymerase A arginine-rich C-terminal domain
+24168at91347	Fragmented	contig_2	471550	470636	-	478.1	249	https://v10-1.orthodb.org/?query=24168at91347	ketol-acid reductoisomerase
+24492at91347	Fragmented	contig_4	87397	86522	-	451.1	253	https://v10-1.orthodb.org/?query=24492at91347	Lysine--tRNA ligase
+25024at91347	Complete	contig_14	34769	36265	+	794.4	429	https://v10-1.orthodb.org/?query=25024at91347	PEP-utilising enzyme, C-terminal
+25383at91347	Missing
+25899at91347	Complete	contig_3	56453	55440	-	525.1	299	https://v10-1.orthodb.org/?query=25899at91347	Lipid-A-disaccharide synthase
+26452at91347	Complete	contig_14	1067948	1069240	+	532.2	359	https://v10-1.orthodb.org/?query=26452at91347	Major facilitator superfamily
+26874at91347	Fragmented	contig_2	547522	548220	+	268.6	190	https://v10-1.orthodb.org/?query=26874at91347	Beta sliding clamp
+26959at91347	Missing
+26964at91347	Missing
+27487at91347	Fragmented	contig_18	104544	105146	+	362.7	184	https://v10-1.orthodb.org/?query=27487at91347	Metalloprotease TldD/PmbA
+27549at91347	Fragmented	contig_2	141364	140651	-	479.7	225	https://v10-1.orthodb.org/?query=27549at91347	DNA helicase, DnaB-like, N-terminal
+27820at91347	Fragmented	contig_14	205328	205954	+	368.3	199	https://v10-1.orthodb.org/?query=27820at91347	Phospholipase D-like domain
+28109at91347	Missing
+29283at91347	Missing
+29509at91347	Fragmented	contig_38	167881	167183	-	344.9	190	https://v10-1.orthodb.org/?query=29509at91347	Chaperone protein DnaJ
+29648at91347	Fragmented	contig_14	30204	28822	-	524.1	338	https://v10-1.orthodb.org/?query=29648at91347	DNA ligase
+29797at91347	Complete	contig_14	219531	220607	+	473.2	311	https://v10-1.orthodb.org/?query=29797at91347	Chorismate mutase
+29906at91347	Fragmented	contig_1	233676	234452	+	450.3	223	https://v10-1.orthodb.org/?query=29906at91347	rod shape-determining protein
+30360at91347	Complete	contig_1	185117	186121	+	451.2	246	https://v10-1.orthodb.org/?query=30360at91347	DNA-directed RNA polymerase subunit alpha
+30417at91347	Fragmented	contig_38	80500	79310	-	449.6	304	https://v10-1.orthodb.org/?query=30417at91347	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+30806at91347	Missing
+30873at91347	Missing
+30994at91347	Complete	contig_18	131648	130167	-	695.1	412	https://v10-1.orthodb.org/?query=30994at91347	leucyl aminopeptidase
+31386at91347	Fragmented	contig_33	97966	97388	-	314.9	162	https://v10-1.orthodb.org/?query=31386at91347	Glyceraldehyde-3-phosphate dehydrogenase
+31545at91347	Complete	contig_1	292355	293527	+	483.4	292	https://v10-1.orthodb.org/?query=31545at91347	GTPase Obg
+31561at91347	Fragmented	contig_33	112146	111241	-	400.0	236	https://v10-1.orthodb.org/?query=31561at91347	Peptidase S49
+31637at91347	Missing
+31738at91347	Complete	contig_13	64329	65624	+	657.0	352	https://v10-1.orthodb.org/?query=31738at91347	NADH-ubiquinone oxidoreductase 51kDa subunit, FMN-binding domain
+31787at91347	Missing
+32356at91347	Fragmented	contig_1	287620	288498	+	412.5	247	https://v10-1.orthodb.org/?query=32356at91347	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+32744at91347	Fragmented	contig_38	150982	150524	-	246.6	129	https://v10-1.orthodb.org/?query=32744at91347	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+33151at91347	Missing
+33224at91347	Fragmented	contig_32	10070	9360	-	428.2	217	https://v10-1.orthodb.org/?query=33224at91347	Tryptophan synthase beta chain
+33442at91347	Missing
+33787at91347	Fragmented	contig_1	299886	300875	+	546.4	299	https://v10-1.orthodb.org/?query=33787at91347	Alpha-D-phosphohexomutase, alpha/beta/alpha domain I
+34836at91347	Complete	contig_3	58738	57938	-	457.3	240	https://v10-1.orthodb.org/?query=34836at91347	UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase
+35016at91347	Missing
+35495at91347	Complete	contig_14	185455	184550	-	327.8	238	https://v10-1.orthodb.org/?query=35495at91347	GTPase Era
+35539at91347	Complete	contig_37	58317	57502	-	439.0	241	https://v10-1.orthodb.org/?query=35539at91347	Glycine--tRNA ligase alpha subunit
+35630at91347	Missing
+35760at91347	Fragmented	contig_18	133015	133656	+	276.6	174	https://v10-1.orthodb.org/?query=35760at91347	LPS export ABC transporter permease LptG
+35816at91347	Missing
+35918at91347	Complete	contig_38	67118	66201	-	490.7	257	https://v10-1.orthodb.org/?query=35918at91347	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+36137at91347	Fragmented	contig_37	116583	116002	-	237.3	151	https://v10-1.orthodb.org/?query=36137at91347	Glycerol-3-phosphate dehydrogenase 
+36271at91347	Fragmented	contig_4	17041	15932	-	275.8	241	https://v10-1.orthodb.org/?query=36271at91347	exonuclease V subunit alpha
+36292at91347	Missing
+36653at91347	Fragmented	contig_13	379917	379216	-	393.1	214	https://v10-1.orthodb.org/?query=36653at91347	Histidinol dehydrogenase
+36667at91347	Missing
+37096at91347	Missing
+37391at91347	Complete	contig_13	381289	380390	-	456.0	250	https://v10-1.orthodb.org/?query=37391at91347	ATP phosphoribosyltransferase
+38001at91347	Missing
+38133at91347	Complete	contig_38	76580	75264	-	590.3	376	https://v10-1.orthodb.org/?query=38133at91347	UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase
+38228at91347	Missing
+38408at91347	Fragmented	contig_32	19026	19667	+	288.9	176	https://v10-1.orthodb.org/?query=38408at91347	Pseudouridine synthase
+38762at91347	Complete	contig_13	68441	69418	+	525.7	274	https://v10-1.orthodb.org/?query=38762at91347	NADH-quinone oxidoreductase subunit H
+38913at91347	Fragmented	contig_14	148670	147876	-	365.7	206	https://v10-1.orthodb.org/?query=38913at91347	Pyridoxal phosphate-dependent transferase
+39012at91347	Fragmented	contig_3	66142	65207	-	481.7	275	https://v10-1.orthodb.org/?query=39012at91347	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+39499at91347	Complete	contig_24	71522	70791	-	408.9	221	https://v10-1.orthodb.org/?query=39499at91347	Ribose-phosphate pyrophosphokinase
+40340at91347	Missing
+40851at91347	Complete	contig_14	132170	131160	-	509.3	289	https://v10-1.orthodb.org/?query=40851at91347	Dual-specificity RNA methyltransferase RlmN
+40895at91347	Missing
+40939at91347	Complete	contig_33	54193	55074	+	433.8	248	https://v10-1.orthodb.org/?query=40939at91347	Protease HtpX
+41092at91347	Complete	contig_4	30600	29725	-	410.8	241	https://v10-1.orthodb.org/?query=41092at91347	Prolipoprotein diacylglyceryl transferase
+41111at91347	Fragmented	contig_13	25491	26354	+	507.9	263	https://v10-1.orthodb.org/?query=41111at91347	Beta-ketoacyl synthase, C-terminal
+42181at91347	Fragmented	contig_14	1080678	1079851	-	358.6	221	https://v10-1.orthodb.org/?query=42181at91347	Riboflavin biosynthesis protein RibD
+42318at91347	Complete	contig_1	117944	118948	+	519.5	296	https://v10-1.orthodb.org/?query=42318at91347	Tryptophan--tRNA ligase
+43000at91347	Complete	contig_2	245800	245075	-	359.7	212	https://v10-1.orthodb.org/?query=43000at91347	Glutamate racemase
+43106at91347	Missing
+43407at91347	Fragmented	contig_14	129843	129190	-	426.8	208	https://v10-1.orthodb.org/?query=43407at91347	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase
+43441at91347	Fragmented	contig_14	335755	335027	-	291.9	189	https://v10-1.orthodb.org/?query=43441at91347	3-oxoacyl-
+43537at91347	Fragmented	contig_1	409512	408325	-	511.0	335	https://v10-1.orthodb.org/?query=43537at91347	DNA primase
+43538at91347	Fragmented	contig_4	144358	145098	+	274.7	176	https://v10-1.orthodb.org/?query=43538at91347	Glutathione synthetase
+43976at91347	Complete	contig_14	866548	867402	+	522.2	271	https://v10-1.orthodb.org/?query=43976at91347	Probable peptidoglycan glycosyltransferase FtsW/RodA
+44171at91347	Missing
+44707at91347	Fragmented	contig_14	1073439	1074179	+	315.5	182	https://v10-1.orthodb.org/?query=44707at91347	Polyprenyl synthetase
+44837at91347	Missing
+45215at91347	Complete	contig_33	236602	237876	+	570.3	354	https://v10-1.orthodb.org/?query=45215at91347	Tyrosine--tRNA ligase
+46153at91347	Complete	contig_38	91743	92636	+	541.2	278	https://v10-1.orthodb.org/?query=46153at91347	3-isopropylmalate dehydrogenase
+46419at91347	Fragmented	contig_18	40299	41303	+	343.9	187	https://v10-1.orthodb.org/?query=46419at91347	Protein HflK
+46906at91347	Fragmented	contig_14	842805	843533	+	317.9	178	https://v10-1.orthodb.org/?query=46906at91347	Transporter-associated domain
+46945at91347	Complete	contig_14	1066841	1067731	+	375.2	248	https://v10-1.orthodb.org/?query=46945at91347	Protoheme IX farnesyltransferase
+46977at91347	Fragmented	contig_1	56373	57320	+	374.9	230	https://v10-1.orthodb.org/?query=46977at91347	Aspartate-semialdehyde dehydrogenase
+47034at91347	Fragmented	contig_2	514375	515385	+	470.1	294	https://v10-1.orthodb.org/?query=47034at91347	Hexapeptide repeat
+47740at91347	Complete	contig_14	227108	226422	-	328.3	193	https://v10-1.orthodb.org/?query=47740at91347	tRNA (guanine-N1-)-methyltransferase, bacteria
+47842at91347	Missing
+48197at91347	Complete	contig_13	33939	35057	+	495.1	317	https://v10-1.orthodb.org/?query=48197at91347	Mur ligase, C-terminal
+48208at91347	Missing
+48224at91347	Complete	contig_2	439212	440174	+	445.1	269	https://v10-1.orthodb.org/?query=48224at91347	Porphobilinogen deaminase
+48740at91347	Complete	contig_13	32806	33720	+	551.8	269	https://v10-1.orthodb.org/?query=48740at91347	Acetyl-CoA carboxylase
+49226at91347	Complete	contig_1	299045	299893	+	415.8	245	https://v10-1.orthodb.org/?query=49226at91347	Dihydropteroate synthase
+49244at91347	Fragmented	contig_1	410632	411186	+	293.7	165	https://v10-1.orthodb.org/?query=49244at91347	tRNA N6-adenosine threonylcarbamoyltransferase
+49282at91347	Complete	contig_1	234518	235636	+	500.7	287	https://v10-1.orthodb.org/?query=49282at91347	Rod shape-determining protein MreC
+49349at91347	Missing
+49353at91347	Fragmented	contig_18	41920	42519	+	255.1	163	https://v10-1.orthodb.org/?query=49353at91347	Protein HflC
+49743at91347	Fragmented	contig_24	75266	75949	+	412.3	211	https://v10-1.orthodb.org/?query=49743at91347	Peptide chain release factor 1
+49804at91347	Missing
+50042at91347	Fragmented	contig_38	123148	123882	+	377.4	209	https://v10-1.orthodb.org/?query=50042at91347	4-hydroxythreonine-4-phosphate dehydrogenase
+50332at91347	Fragmented	contig_18	47392	47844	+	177.0	121	https://v10-1.orthodb.org/?query=50332at91347	23S rRNA (guanosine-2'-O-)-methyltransferase RlmB
+50585at91347	Fragmented	contig_1	85725	86159	+	176.4	122	https://v10-1.orthodb.org/?query=50585at91347	Pimeloyl-
+51115at91347	Missing
+51202at91347	Complete	contig_2	507674	508354	+	366.8	206	https://v10-1.orthodb.org/?query=51202at91347	ATP synthase subunit a
+51348at91347	Fragmented	contig_14	542042	541305	-	344.8	206	https://v10-1.orthodb.org/?query=51348at91347	Pyridoxal phosphate-dependent transferase
+52122at91347	Complete	contig_2	304728	305495	+	347.7	218	https://v10-1.orthodb.org/?query=52122at91347	Triosephosphate isomerase
+52324at91347	Missing
+52332at91347	Missing
+52475at91347	Fragmented	contig_33	25733	26509	+	445.9	233	https://v10-1.orthodb.org/?query=52475at91347	Opacity-associated protein A
+52476at91347	Missing
+52566at91347	Missing
+52719at91347	Complete	contig_38	75175	74021	-	570.5	334	https://v10-1.orthodb.org/?query=52719at91347	Probable peptidoglycan glycosyltransferase FtsW
+52925at91347	Complete	contig_3	64253	63396	-	331.6	226	https://v10-1.orthodb.org/?query=52925at91347	Phosphatidate cytidylyltransferase
+52934at91347	Complete	contig_2	238313	237348	-	433.0	280	https://v10-1.orthodb.org/?query=52934at91347	Biotin--acetyl-CoA-carboxylase ligase
+53222at91347	Fragmented	contig_14	89796	89098	-	346.1	198	https://v10-1.orthodb.org/?query=53222at91347	4-hydroxy-tetrahydrodipicolinate synthase
+53308at91347	Complete	contig_32	35290	36087	+	305.0	209	https://v10-1.orthodb.org/?query=53308at91347	Orotidine 5'-phosphate decarboxylase
+53337at91347	Missing
+54184at91347	Complete	contig_18	28611	27625	-	454.6	254	https://v10-1.orthodb.org/?query=54184at91347	Phosphatidylserine decarboxylase
+54310at91347	Complete	contig_2	239155	238310	-	396.1	252	https://v10-1.orthodb.org/?query=54310at91347	UDP-N-acetylenolpyruvoylglucosamine reductase
+54393at91347	Complete	contig_14	957173	958168	+	415.2	245	https://v10-1.orthodb.org/?query=54393at91347	Tetrahydrofolate dehydrogenase/cyclohydrolase
+54756at91347	Missing
+55352at91347	Missing
+55368at91347	Complete	contig_38	179545	178733	-	377.1	214	https://v10-1.orthodb.org/?query=55368at91347	Homoserine kinase
+56003at91347	Fragmented	contig_14	81860	82645	+	380.7	228	https://v10-1.orthodb.org/?query=56003at91347	Succinyl-diaminopimelate desuccinylase
+56018at91347	Missing
+56094at91347	Complete	contig_3	67925	67200	-	331.2	200	https://v10-1.orthodb.org/?query=56094at91347	Uridylate kinase
+56156at91347	Complete	contig_3	79732	80430	+	296.4	199	https://v10-1.orthodb.org/?query=56156at91347	5'-methylthioadenosine/S-adenosylhomocysteine nucleosidase
+56250at91347	Complete	contig_1	191787	190981	-	332.5	225	https://v10-1.orthodb.org/?query=56250at91347	Methionyl-tRNA formyltransferase
+56253at91347	Fragmented	contig_2	280821	280198	-	354.6	195	https://v10-1.orthodb.org/?query=56253at91347	Methylenetetrahydrofolate reductase
+56258at91347	Fragmented	contig_38	123879	124313	+	163.0	119	https://v10-1.orthodb.org/?query=56258at91347	16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))- dimethyltransferase
+56387at91347	Fragmented	contig_38	83564	83094	-	221.0	128	https://v10-1.orthodb.org/?query=56387at91347	S-adenosyl-L-methionine-dependent methyltransferase
+56477at91347	Fragmented	contig_3	69779	69279	-	294.0	146	https://v10-1.orthodb.org/?query=56477at91347	Ribosomal protein S2
+56763at91347	Complete	contig_13	31232	31909	+	330.4	190	https://v10-1.orthodb.org/?query=56763at91347	tRNA pseudouridine synthase A
+56764at91347	Fragmented	contig_14	217538	216825	-	348.2	193	https://v10-1.orthodb.org/?query=56764at91347	Pseudouridine synthase
+56819at91347	Complete	contig_14	183798	183067	-	361.1	219	https://v10-1.orthodb.org/?query=56819at91347	Pyridoxine 5'-phosphate synthase
+56917at91347	Fragmented	contig_18	37520	38020	+	239.9	146	https://v10-1.orthodb.org/?query=56917at91347	tRNA dimethylallyltransferase
+57147at91347	Fragmented	contig_14	772386	771358	-	447.2	264	https://v10-1.orthodb.org/?query=57147at91347	Dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex
+57151at91347	Missing
+57831at91347	Complete	contig_2	617578	618402	+	264.8	168	https://v10-1.orthodb.org/?query=57831at91347	Orotate phosphoribosyltransferase
+58196at91347	Complete	contig_1	116525	117190	+	352.7	197	https://v10-1.orthodb.org/?query=58196at91347	Ribulose-phosphate 3-epimerase
+58439at91347	Fragmented	contig_1	296295	296738	+	179.9	114	https://v10-1.orthodb.org/?query=58439at91347	Ribosomal RNA large subunit methyltransferase E
+58494at91347	Complete	contig_2	301765	302511	+	323.9	217	https://v10-1.orthodb.org/?query=58494at91347	ferredoxin--NADP(+) reductase
+58562at91347	Fragmented	contig_38	147232	146339	-	317.0	206	https://v10-1.orthodb.org/?query=58562at91347	carbamoyl-phosphate synthase small subunit
+58706at91347	Missing
+58708at91347	Fragmented	contig_14	603402	603974	+	319.7	173	https://v10-1.orthodb.org/?query=58708at91347	Pyridine nucleotide-disulphide oxidoreductase, class-II
+59634at91347	Fragmented	contig_4	158090	157713	-	166.5	98	https://v10-1.orthodb.org/?query=59634at91347	tRNA (guanine-N(7)-)-methyltransferase
+59851at91347	Complete	contig_33	225488	224841	-	376.7	193	https://v10-1.orthodb.org/?query=59851at91347	Ribonuclease T
+60543at91347	Missing
+60900at91347	Missing
+60967at91347	Fragmented	contig_1	84883	84395	-	153.9	104	https://v10-1.orthodb.org/?query=60967at91347	Fe/S biogenesis protein NfuA
+61400at91347	Complete	contig_33	215003	215791	+	298.2	181	https://v10-1.orthodb.org/?query=61400at91347	Lumazine-binding domain
+61409at91347	Fragmented	contig_2	440171	440767	+	192.9	157	https://v10-1.orthodb.org/?query=61409at91347	Uroporphyrinogen-III synthase
+61434at91347	Complete	contig_14	492204	491362	-	315.3	190	https://v10-1.orthodb.org/?query=61434at91347	3-deoxy-manno-octulosonate cytidylyltransferase
+61690at91347	Fragmented	contig_2	435172	434459	-	230.1	156	https://v10-1.orthodb.org/?query=61690at91347	Diaminopimelate epimerase
+62284at91347	Fragmented	contig_14	1066228	1066500	+	132.4	82	https://v10-1.orthodb.org/?query=62284at91347	Cytochrome o ubiquinol oxidase subunit III
+62379at91347	Fragmented	contig_13	375643	375218	-	257.3	130	https://v10-1.orthodb.org/?query=62379at91347	Imidazole glycerol phosphate synthase subunit HisF
+62466at91347	Fragmented	contig_24	77429	77983	+	301.8	167	https://v10-1.orthodb.org/?query=62466at91347	Protein SirB1, N-terminal
+62648at91347	Complete	contig_13	61275	61937	+	367.2	171	https://v10-1.orthodb.org/?query=62648at91347	NADH-quinone oxidoreductase subunit B
+62655at91347	Fragmented	contig_24	67477	66587	-	320.6	216	https://v10-1.orthodb.org/?query=62655at91347	Ribosome-binding ATPase YchF
+63025at91347	Complete	contig_38	216051	217082	+	411.3	277	https://v10-1.orthodb.org/?query=63025at91347	Methyltransferase small domain
+63042at91347	Fragmented	contig_33	23849	23412	-	250.3	129	https://v10-1.orthodb.org/?query=63042at91347	Zinc import ATP-binding protein ZnuC
+63850at91347	Fragmented	contig_1	429793	430299	+	292.2	153	https://v10-1.orthodb.org/?query=63850at91347	3,4-dihydroxy-2-butanone 4-phosphate synthase
+63936at91347	Missing
+64091at91347	Complete	contig_14	745052	745804	+	333.5	202	https://v10-1.orthodb.org/?query=64091at91347	Histidine phosphatase superfamily
+64145at91347	Complete	contig_14	227687	227139	-	231.0	153	https://v10-1.orthodb.org/?query=64145at91347	Ribosome maturation factor RimM
+64179at91347	Missing
+64259at91347	Complete	contig_33	242292	241657	-	314.4	187	https://v10-1.orthodb.org/?query=64259at91347	Endonuclease III
+64323at91347	Missing
+64441at91347	Missing
+64486at91347	Complete	contig_13	582853	583401	+	281.3	161	https://v10-1.orthodb.org/?query=64486at91347	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase
+64712at91347	Complete	contig_13	18311	19246	+	418.7	251	https://v10-1.orthodb.org/?query=64712at91347	ribosomal protein L3 N(5)-glutamine methyltransferase
+64742at91347	Complete	contig_1	184471	185091	+	360.4	191	https://v10-1.orthodb.org/?query=64742at91347	RNA-binding S4 domain
+64924at91347	Fragmented	contig_13	18007	17594	-	209.3	116	https://v10-1.orthodb.org/?query=64924at91347	Smr domain
+64954at91347	Complete	contig_33	159686	160546	+	460.4	256	https://v10-1.orthodb.org/?query=64954at91347	Phenylalanine--tRNA ligase alpha subunit
+64955at91347	Fragmented	contig_13	376218	375625	-	257.7	178	https://v10-1.orthodb.org/?query=64955at91347	1-(5-phosphoribosyl)-5-
+64963at91347	Complete	contig_13	69433	69975	+	279.9	143	https://v10-1.orthodb.org/?query=64963at91347	4Fe-4S ferredoxin, iron-sulphur binding, conserved site
+64968at91347	Fragmented	contig_2	511666	512181	+	237.2	144	https://v10-1.orthodb.org/?query=64968at91347	ATP synthase, F1 complex, gamma subunit
+65110at91347	Complete	contig_2	612922	612389	-	253.2	158	https://v10-1.orthodb.org/?query=65110at91347	Guanylate kinase
+65588at91347	Missing
+65730at91347	Fragmented	contig_3	68742	68263	-	116.1	91	https://v10-1.orthodb.org/?query=65730at91347	Elongation factor Ts
+65823at91347	Complete	contig_32	32595	32005	-	332.4	178	https://v10-1.orthodb.org/?query=65823at91347	GTP cyclohydrolase II
+65824at91347	Missing
+65961at91347	Complete	contig_33	222834	222253	-	146.6	171	https://v10-1.orthodb.org/?query=65961at91347	Superoxide dismutase
+66051at91347	Missing
+66179at91347	Fragmented	contig_24	72738	72142	-	254.4	160	https://v10-1.orthodb.org/?query=66179at91347	4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase
+66368at91347	Complete	contig_24	68380	67796	-	241.4	159	https://v10-1.orthodb.org/?query=66368at91347	Peptidyl-tRNA hydrolase
+67100at91347	Missing
+67418at91347	Complete	contig_18	95503	94973	-	292.3	155	https://v10-1.orthodb.org/?query=67418at91347	Inorganic pyrophosphatase
+67457at91347	Complete	contig_38	43163	41628	-	648.6	423	https://v10-1.orthodb.org/?query=67457at91347	pyruvate dehydrogenase complex dihydrolipoyllysine-residue acetyltransferase
+67463at91347	Fragmented	contig_31	101143	101835	+	248.1	157	https://v10-1.orthodb.org/?query=67463at91347	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+67620at91347	Fragmented	contig_14	333683	333186	-	282.2	155	https://v10-1.orthodb.org/?query=67620at91347	Short-chain dehydrogenase/reductase, conserved site
+67725at91347	Missing
+68569at91347	Complete	contig_14	327826	327029	-	342.6	218	https://v10-1.orthodb.org/?query=68569at91347	metal-dependent hydrolase
+68836at91347	Fragmented	contig_13	330093	330401	+	199.3	101	https://v10-1.orthodb.org/?query=68836at91347	dCTP deaminase
+69316at91347	Fragmented	contig_4	94001	94753	+	220.1	166	https://v10-1.orthodb.org/?query=69316at91347	folate-binding protein
+69788at91347	Fragmented	contig_3	25020	25580	+	244.2	150	https://v10-1.orthodb.org/?query=69788at91347	Hydroxyacylglutathione hydrolase
+69849at91347	Fragmented	contig_38	60589	60936	+	153.7	99	https://v10-1.orthodb.org/?query=69849at91347	Dephospho-CoA kinase
+70091at91347	Complete	contig_38	11606	12073	+	232.9	134	https://v10-1.orthodb.org/?query=70091at91347	7,8-Dihydro-6-hydroxymethylpterin-pyrophosphokinase, HPPK
+70283at91347	Missing
+70738at91347	Fragmented	contig_24	75949	76464	+	165.7	120	https://v10-1.orthodb.org/?query=70738at91347	Release factor glutamine methyltransferase
+70972at91347	Missing
+71136at91347	Complete	contig_13	270878	270390	-	300.5	150	https://v10-1.orthodb.org/?query=71136at91347	GTP cyclohydrolase I
+71239at91347	Complete	contig_32	9176	8370	-	390.9	234	https://v10-1.orthodb.org/?query=71239at91347	Tryptophan synthase alpha chain
+71716at91347	Missing
+71844at91347	Fragmented	contig_38	125238	125933	+	274.8	180	https://v10-1.orthodb.org/?query=71844at91347	Bis(5'-nucleosyl)-tetraphosphatase, symmetrical
+72064at91347	Complete	contig_1	281290	280715	-	200.5	153	https://v10-1.orthodb.org/?query=72064at91347	Lipopolysaccharide assembly, LptC-related
+72076at91347	Fragmented	contig_13	376735	376361	-	145.6	99	https://v10-1.orthodb.org/?query=72076at91347	Imidazole glycerol phosphate synthase subunit HisH
+72088at91347	Fragmented	contig_1	195297	195743	+	160.3	105	https://v10-1.orthodb.org/?query=72088at91347	shikimate dehydrogenase
+72355at91347	Complete	contig_1	112375	112980	+	235.5	119	https://v10-1.orthodb.org/?query=72355at91347	Shikimate kinase 1
+72356at91347	Complete	contig_14	870314	870964	+	251.0	150	https://v10-1.orthodb.org/?query=72356at91347	Octanoyltransferase
+73023at91347	Fragmented	contig_14	1059029	1058124	-	327.3	263	https://v10-1.orthodb.org/?query=73023at91347	Trigger factor
+73105at91347	Fragmented	contig_1	192450	192151	-	112.7	78	https://v10-1.orthodb.org/?query=73105at91347	Peptide deformylase
+73130at91347	Fragmented	contig_1	311162	311776	+	212.1	125	https://v10-1.orthodb.org/?query=73130at91347	tRNA pseudouridine synthase B
+73167at91347	Complete	contig_1	255528	255956	+	223.1	127	https://v10-1.orthodb.org/?query=73167at91347	Ribosomal protein L13
+73580at91347	Complete	contig_1	235620	236108	+	194.3	135	https://v10-1.orthodb.org/?query=73580at91347	Rod shape-determining protein MreD
+73655at91347	Missing
+73785at91347	Complete	contig_2	509186	509719	+	205.0	148	https://v10-1.orthodb.org/?query=73785at91347	ATP synthase subunit delta
+73798at91347	Complete	contig_38	121716	122894	+	512.4	349	https://v10-1.orthodb.org/?query=73798at91347	Peptidyl-prolyl cis-trans isomerase, PpiC-type
+74046at91347	Missing
+74115at91347	Missing
+74209at91347	Fragmented	contig_14	198802	199320	+	267.4	149	https://v10-1.orthodb.org/?query=74209at91347	Uracil-DNA glycosylase
+74260at91347	Complete	contig_1	295245	295721	+	244.7	138	https://v10-1.orthodb.org/?query=74260at91347	Transcription elongation factor GreA
+74468at91347	Complete	contig_14	597841	597362	-	229.6	140	https://v10-1.orthodb.org/?query=74468at91347	outer membrane lipoprotein carrier protein LolA
+74706at91347	Complete	contig_18	29780	30394	+	271.6	154	https://v10-1.orthodb.org/?query=74706at91347	Oligoribonuclease
+74856at91347	Missing
+75116at91347	Complete	contig_3	57833	57381	-	154.9	124	https://v10-1.orthodb.org/?query=75116at91347	beta-hydroxyacyl-ACP dehydratase
+75170at91347	Fragmented	contig_1	194723	195055	+	112.4	66	https://v10-1.orthodb.org/?query=75170at91347	Threonylcarbamoyl-AMP synthase
+75392at91347	Fragmented	contig_14	861100	861789	+	213.8	161	https://v10-1.orthodb.org/?query=75392at91347	DNA polymerase III subunit delta
+75689at91347	Complete	contig_14	236535	236999	+	165.7	115	https://v10-1.orthodb.org/?query=75689at91347	SsrA-binding protein
+75763at91347	Complete	contig_14	501847	501164	-	317.6	191	https://v10-1.orthodb.org/?query=75763at91347	Cytidylate kinase
+75919at91347	Complete	contig_24	8217	7525	-	258.5	175	https://v10-1.orthodb.org/?query=75919at91347	Septum formation inhibitor MinC, C-terminal
+75969at91347	Complete	contig_14	753031	752510	-	229.9	133	https://v10-1.orthodb.org/?query=75969at91347	Peptidoglycan-associated protein
+75999at91347	Complete	contig_38	148507	147656	-	286.9	204	https://v10-1.orthodb.org/?query=75999at91347	4-hydroxy-tetrahydrodipicolinate reductase
+76135at91347	Missing
+76222at91347	Missing
+76350at91347	Missing
+76438at91347	Fragmented	contig_13	63834	64172	+	174.2	93	https://v10-1.orthodb.org/?query=76438at91347	NADH-quinone oxidoreductase subunit E
+76441at91347	Complete	contig_14	1017538	1016810	-	229.9	159	https://v10-1.orthodb.org/?query=76441at91347	Adenylate kinase
+76920at91347	Complete	contig_38	8736	9191	+	231.4	128	https://v10-1.orthodb.org/?query=76920at91347	Zinc finger, DksA/TraR C4-type
+77060at91347	Complete	contig_3	23751	23011	-	361.3	206	https://v10-1.orthodb.org/?query=77060at91347	DNA polymerase III subunit epsilon
+77071at91347	Fragmented	contig_14	961276	961824	+	224.0	155	https://v10-1.orthodb.org/?query=77071at91347	UDP-2,3-diacylglucosamine diphosphatase
+77165at91347	Complete	contig_13	374875	374264	-	272.6	168	https://v10-1.orthodb.org/?query=77165at91347	Phosphoribosyl-AMP cyclohydrolase domain
+77286at91347	Fragmented	contig_1	152310	152576	+	168.9	85	https://v10-1.orthodb.org/?query=77286at91347	Ribosomal protein S7 domain
+77379at91347	Missing
+77687at91347	Complete	contig_3	67051	66494	-	264.8	171	https://v10-1.orthodb.org/?query=77687at91347	Ribosome-recycling factor
+77782at91347	Complete	contig_2	293921	294451	+	258.4	144	https://v10-1.orthodb.org/?query=77782at91347	ATP-dependent protease subunit HslV
+78274at91347	Missing
+78429at91347	Complete	contig_4	147507	148265	+	330.3	205	https://v10-1.orthodb.org/?query=78429at91347	Pyridoxal phosphate homeostasis protein
+78566at91347	Fragmented	contig_2	623376	623029	-	159.7	104	https://v10-1.orthodb.org/?query=78566at91347	pantetheine-phosphate adenylyltransferase
+78786at91347	Fragmented	contig_2	358710	359135	+	144.8	109	https://v10-1.orthodb.org/?query=78786at91347	GTP binding domain
+78998at91347	Missing
+79018at91347	Complete	contig_2	619703	618957	-	173.2	123	https://v10-1.orthodb.org/?query=79018at91347	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+79257at91347	Fragmented	contig_31	101817	102182	+	178.9	112	https://v10-1.orthodb.org/?query=79257at91347	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase
+79300at91347	Complete	contig_14	179933	179310	-	265.6	151	https://v10-1.orthodb.org/?query=79300at91347	tRNA-specific adenosine deaminase
+79384at91347	Fragmented	contig_18	14550	14798	+	120.3	78	https://v10-1.orthodb.org/?query=79384at91347	Elongation factor P
+79395at91347	Fragmented	contig_14	329190	328834	-	148.1	94	https://v10-1.orthodb.org/?query=79395at91347	Thymidylate kinase
+80037at91347	Complete	contig_1	184049	184504	+	242.0	114	https://v10-1.orthodb.org/?query=80037at91347	Ribosomal protein S11
+80129at91347	Complete	contig_24	127231	126488	-	243.7	202	https://v10-1.orthodb.org/?query=80129at91347	Uncharacterised protein family UPF0259
+80271at91347	Complete	contig_33	75486	76181	+	235.1	178	https://v10-1.orthodb.org/?query=80271at91347	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex dimerization subunit type 1 TsaB
+80419at91347	Complete	contig_14	1079763	1079293	-	204.9	133	https://v10-1.orthodb.org/?query=80419at91347	6,7-dimethyl-8-ribityllumazine synthase
+80524at91347	Complete	contig_14	217941	218678	+	320.8	216	https://v10-1.orthodb.org/?query=80524at91347	Outer membrane protein assembly factor BamD
+80874at91347	Duplicated	contig_1	179600	180022	+	218.2	119	https://v10-1.orthodb.org/?query=80874at91347	Ribosomal protein S14
+80874at91347	Duplicated	contig_1	179261	179566	+	232.7	101	https://v10-1.orthodb.org/?query=80874at91347	Ribosomal protein S14
+80956at91347	Missing
+80958at91347	Complete	contig_1	255972	256364	+	213.9	116	https://v10-1.orthodb.org/?query=80958at91347	Ribosomal protein S5 domain 2-type fold
+80962at91347	Fragmented	contig_18	64271	64648	+	130.2	97	https://v10-1.orthodb.org/?query=80962at91347	Ribosomal protein L9
+80995at91347	Missing
+81099at91347	Complete	contig_3	18749	18009	-	316.5	174	https://v10-1.orthodb.org/?query=81099at91347	Phosphoheptose isomerase
+81206at91347	Fragmented	contig_13	60894	61259	+	161.8	91	https://v10-1.orthodb.org/?query=81206at91347	NADH-quinone oxidoreductase subunit A
+81317at91347	Complete	contig_1	327514	326939	-	270.9	171	https://v10-1.orthodb.org/?query=81317at91347	BON domain
+81647at91347	Complete	contig_14	439808	440137	+	141.7	90	https://v10-1.orthodb.org/?query=81647at91347	Sulfurtransferase
+81712at91347	Complete	contig_2	508788	509171	+	98.8	110	https://v10-1.orthodb.org/?query=81712at91347	ATP synthase subunit b
+81834at91347	Complete	contig_1	176982	177392	+	251.3	126	https://v10-1.orthodb.org/?query=81834at91347	Ribosomal protein L16
+82202at91347	Missing
+82289at91347	Complete	contig_3	82271	81927	-	158.3	97	https://v10-1.orthodb.org/?query=82289at91347	Iron-sulfur cluster insertion protein ErpA
+82522at91347	Complete	contig_1	183676	184032	+	190.4	107	https://v10-1.orthodb.org/?query=82522at91347	Ribosomal protein S13
+82918at91347	Complete	contig_4	107271	107627	+	175.6	95	https://v10-1.orthodb.org/?query=82918at91347	Cell division protein ZapA
+83088at91347	Missing
+83425at91347	Complete	contig_1	186146	186529	+	218.8	115	https://v10-1.orthodb.org/?query=83425at91347	Ribosomal protein L17
+83959at91347	Complete	contig_1	172892	173224	+	212.9	99	https://v10-1.orthodb.org/?query=83959at91347	Ribosomal protein S10
+84085at91347	Complete	contig_1	178381	178704	+	143.5	87	https://v10-1.orthodb.org/?query=84085at91347	Ribosomal protein L24
+84147at91347	Missing
+84552at91347	Complete	contig_38	152034	151447	-	241.9	162	https://v10-1.orthodb.org/?query=84552at91347	signal peptidase II
+84827at91347	Fragmented	contig_2	513755	514117	+	86.1	65	https://v10-1.orthodb.org/?query=84827at91347	ATP synthase delta/epsilon subunit, C-terminal domain
+84909at91347	Complete	contig_4	159513	159794	+	127.3	73	https://v10-1.orthodb.org/?query=84909at91347	Fe(2+)-trafficking protein
+84924at91347	Fragmented	contig_14	441749	441967	+	92.1	54	https://v10-1.orthodb.org/?query=84924at91347	Hemimethylated DNA-binding domain
+84938at91347	Complete	contig_1	416580	416948	+	164.1	106	https://v10-1.orthodb.org/?query=84938at91347	7,8-dihydroneopterin aldolase
+84972at91347	Complete	contig_14	1060077	1059763	-	126.4	90	https://v10-1.orthodb.org/?query=84972at91347	BolA protein
+85582at91347	Fragmented	contig_13	175357	175214	-	54.6	32	https://v10-1.orthodb.org/?query=85582at91347	Ribosomal protein L25
+85777at91347	Complete	contig_14	499220	498936	-	134.1	77	https://v10-1.orthodb.org/?query=85777at91347	Integration host factor subunit beta
+85931at91347	Complete	contig_1	175920	176252	+	160.4	88	https://v10-1.orthodb.org/?query=85931at91347	Ribosomal protein L22/L17
+86613at91347	Fragmented	contig_1	228940	228599	-	141.0	77	https://v10-1.orthodb.org/?query=86613at91347	Biotin carboxyl carrier protein of acetyl-CoA carboxylase
+86761at91347	Complete	contig_1	175628	175936	+	188.6	88	https://v10-1.orthodb.org/?query=86761at91347	Ribosomal protein S19, bacterial-type
+86762at91347	Complete	contig_37	117871	117506	-	100.4	90	https://v10-1.orthodb.org/?query=86762at91347	Rhodanese-like domain
+87018at91347	Complete	contig_1	150838	151218	+	137.9	91	https://v10-1.orthodb.org/?query=87018at91347	Protein TusC
+87137at91347	Missing
+87428at91347	Fragmented	contig_14	226166	225954	-	95.1	60	https://v10-1.orthodb.org/?query=87428at91347	Ribosomal protein L19
+87550at91347	Complete	contig_14	842248	842715	+	179.9	127	https://v10-1.orthodb.org/?query=87550at91347	Endoribonuclease YbeY
+87655at91347	Fragmented	contig_1	150621	150860	+	72.1	60	https://v10-1.orthodb.org/?query=87655at91347	Sulfurtransferase TusD
+87813at91347	Complete	contig_14	1086913	1086641	-	142.9	84	https://v10-1.orthodb.org/?query=87813at91347	Preprotein translocase subunit YajC
+87971at91347	Complete	contig_18	9536	9829	+	165.7	89	https://v10-1.orthodb.org/?query=87971at91347	GroES chaperonin family
+87977at91347	Complete	contig_1	174474	174734	+	111.5	73	https://v10-1.orthodb.org/?query=87977at91347	Ribosomal protein L25/L23
+88237at91347	Complete	contig_18	63207	63602	+	188.7	104	https://v10-1.orthodb.org/?query=88237at91347	Ribosomal protein S6
+88329at91347	Complete	contig_14	232304	231765	-	208.7	149	https://v10-1.orthodb.org/?query=88329at91347	Protein GrpE
+88478at91347	Complete	contig_1	290666	290977	+	138.5	88	https://v10-1.orthodb.org/?query=88478at91347	Ribosomal protein L21
+88640at91347	Complete	contig_33	224122	224469	+	182.3	97	https://v10-1.orthodb.org/?query=88640at91347	Glutaredoxin
+88866at91347	Fragmented	contig_33	158835	159116	+	109.0	65	https://v10-1.orthodb.org/?query=88866at91347	Ribosomal protein L20
+89583at91347	Complete	contig_1	177583	177837	+	144.7	73	https://v10-1.orthodb.org/?query=89583at91347	Ribosomal protein S17/S11
+89704at91347	Missing
+90110at91347	Missing
+90168at91347	Complete	contig_24	6679	6413	-	131.2	76	https://v10-1.orthodb.org/?query=90168at91347	Cell division topological specificity factor
+90346at91347	Missing
+90433at91347	Complete	contig_4	145415	146395	+	196.4	125	https://v10-1.orthodb.org/?query=90433at91347	YqgF/RNase H-like domain
+90666at91347	Complete	contig_3	59454	58969	-	186.2	141	https://v10-1.orthodb.org/?query=90666at91347	Chaperone protein Skp
+90759at91347	Complete	contig_33	162954	163253	+	181.0	91	https://v10-1.orthodb.org/?query=90759at91347	Integration host factor subunit alpha
+91012at91347	Complete	contig_14	609004	609222	+	134.0	59	https://v10-1.orthodb.org/?query=91012at91347	RNA-binding domain, S1
+91468at91347	Complete	contig_14	1020633	1020253	-	108.2	66	https://v10-1.orthodb.org/?query=91468at91347	Nucleoid-associated protein YbaB/EbfC family
+91936at91347	Complete	contig_14	1066500	1066829	+	138.5	92	https://v10-1.orthodb.org/?query=91936at91347	cytochrome o ubiquinol oxidase subunit IV
+91994at91347	Complete	contig_2	544918	544592	-	119.8	83	https://v10-1.orthodb.org/?query=91994at91347	Ribonuclease P
+92123at91347	Complete	contig_38	156152	156415	+	141.4	76	https://v10-1.orthodb.org/?query=92123at91347	Ribosomal protein S20
+92226at91347	Complete	contig_2	621665	621928	+	127.9	59	https://v10-1.orthodb.org/?query=92226at91347	Ribosomal protein L28/L24
+92241at91347	Complete	contig_1	290998	291255	+	142.0	74	https://v10-1.orthodb.org/?query=92241at91347	Ribosomal protein L27
+92685at91347	Complete	contig_1	410395	410180	-	135.8	59	https://v10-1.orthodb.org/?query=92685at91347	Ribosomal protein S21
+92695at91347	Complete	contig_14	183067	182687	-	148.2	106	https://v10-1.orthodb.org/?query=92695at91347	Holo-
+92896at91347	Fragmented	contig_1	310860	311162	+	87.0	62	https://v10-1.orthodb.org/?query=92896at91347	Ribosome-binding factor A
+92978at91347	Complete	contig_14	34238	34495	+	127.4	67	https://v10-1.orthodb.org/?query=92978at91347	Phosphotransferase system, HPr histidine phosphorylation site
+93271at91347	Missing
+93345at91347	Fragmented	contig_13	69987	70331	+	146.7	80	https://v10-1.orthodb.org/?query=93345at91347	NADH:ubiquinone oxidoreductase subunit J
+93508at91347	Complete	contig_2	612334	612020	-	118.6	60	https://v10-1.orthodb.org/?query=93508at91347	DNA-directed RNA polymerase subunit omega
+93644at91347	Complete	contig_14	332976	332740	-	122.1	68	https://v10-1.orthodb.org/?query=93644at91347	Acyl carrier protein
+93833at91347	Complete	contig_18	63928	64155	+	149.5	69	https://v10-1.orthodb.org/?query=93833at91347	Ribosomal protein S18
+93912at91347	Missing
+94338at91347	Fragmented	contig_14	227955	227749	-	92.7	44	https://v10-1.orthodb.org/?query=94338at91347	Ribosomal protein S16
+94367at91347	Complete	contig_31	154322	154483	+	106.5	46	https://v10-1.orthodb.org/?query=94367at91347	carbon storage regulator
+94802at91347	Complete	contig_1	151225	151539	+	97.7	78	https://v10-1.orthodb.org/?query=94802at91347	Protein TusB
+94841at91347	Complete	contig_2	621921	622088	+	110.0	51	https://v10-1.orthodb.org/?query=94841at91347	Ribosomal protein L33
+95161at91347	Missing
+95313at91347	Complete	contig_31	100663	100932	+	125.8	77	https://v10-1.orthodb.org/?query=95313at91347	Cell division protein FtsB
+95359at91347	Complete	contig_2	508401	508640	+	136.2	62	https://v10-1.orthodb.org/?query=95359at91347	ATP synthase subunit c
+95497at91347	Complete	contig_2	234044	233661	-	137.5	104	https://v10-1.orthodb.org/?query=95497at91347	Protein translocase subunit SecE
+95703at91347	Complete	contig_14	337213	337040	-	105.0	49	https://v10-1.orthodb.org/?query=95703at91347	Zinc-binding ribosomal protein
+95873at91347	Complete	contig_13	70539	70841	+	152.5	93	https://v10-1.orthodb.org/?query=95873at91347	NADH-quinone oxidoreductase subunit K
+96165at91347	Complete	contig_2	545108	544968	-	97.4	39	https://v10-1.orthodb.org/?query=96165at91347	Ribosomal protein L34
+96177at91347	Missing
+96727at91347	Complete	contig_1	177392	177583	+	106.7	48	https://v10-1.orthodb.org/?query=96727at91347	Ribosomal protein L29/L35
+96867at91347	Complete	contig_1	183413	183529	+	55.9	25	https://v10-1.orthodb.org/?query=96867at91347	Ribosomal protein L36

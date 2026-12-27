@@ -1,0 +1,309 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  /home/samsagirl/bioinf_edu/bioinf_pratice/genome_assembly/busco_downloads/lineages/enterobacterales_odb10/hmms/9913at91347.hmm
+# target sequence database:        ../busco/polished/prodigal_output/predicted_genes/predicted.faa
+# per-dom hits tabular output:     ../busco/polished/run_enterobacterales_odb10/hmmer_output/9913at91347.out
+# number of worker threads:        1
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       9913at91347  [M=518]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence                        Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------                        -----------
+   1.5e-291  965.4   2.2   2.8e-291  964.5   2.2    1.4  1  contig_2_pilon:349676-351499|-   contig_2_pilon_327 # 349676 # 35
+    2.9e-38  129.7   0.4    1.7e-24   84.3   0.1    2.6  3  contig_1_pilon:152926-155040|+   contig_1_pilon_152 # 152926 # 15
+    3.4e-32  109.7   2.2      5e-32  109.1   0.1    2.3  3  contig_14_pilon:187659-189458|-  contig_14_pilon_163 # 187659 # 1
+    1.3e-17   61.6   1.4    1.8e-16   57.8   0.0    2.0  2  contig_1_pilon:155111-156295|+   contig_1_pilon_153 # 155111 # 15
+    3.6e-17   60.1   0.0    4.5e-17   59.8   0.0    1.0  1  contig_2_pilon:235121-235816|-   contig_2_pilon_223 # 235121 # 23
+    1.7e-12   44.7   0.5    3.7e-12   43.6   0.5    1.5  1  contig_1_pilon:308440-311112|+   contig_1_pilon_321 # 308440 # 31
+    1.1e-09   35.5   0.0    3.5e-07   27.2   0.1    2.8  2  contig_31_pilon:98238-99323|+    contig_31_pilon_91 # 98238 # 993
+      1e-06   25.7   0.0    1.2e-06   25.4   0.0    1.2  1  contig_37_pilon:93755-95599|-    contig_37_pilon_82 # 93755 # 955
+    3.4e-05   20.6   0.0    4.4e-05   20.3   0.0    1.1  1  contig_38_pilon:214043-214429|-  contig_38_pilon_204 # 214043 # 2
+
+
+Domain annotation for each sequence (and alignments):
+>> contig_2_pilon:349676-351499|-  contig_2_pilon_327 # 349676 # 351499 # -1 # ID=12_327;partial=00;start_type=GTG;rbs_m
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  964.5   2.2  4.7e-294  2.8e-291       1     518 []       5     602 ..       5     602 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 964.5 bits;  conditional E-value: 4.7e-294
+                     9913at91347   1 lrniaiiahvdhgkttlvdkllqqsgtf.......ervmdsndlekergitilakntaikw.dyrinivdtpghadfgg 71 
+                                     lrniaiiahvdhgkttlvdkllqqsgtf       ervmdsndlekergitilakntaikw dyrinivdtpghadfgg
+  contig_2_pilon:349676-351499|-   5 LRNIAIIAHVDHGKTTLVDKLLQQSGTFdsraetqERVMDSNDLEKERGITILAKNTAIKWnDYRINIVDTPGHADFGG 83 
+                                     79************************99555555569************************66**************** PP
+
+                     9913at91347  72 evervlsmvdsvllvvdaldgpmpqtrfvtkkafayglkpivvinkvdr...rpdwvvdqvfdlfvnldatdeqldfpi 147
+                                     everv+smvdsvllvvda+dgpmpqtrfvtkkafayglkpivvinkvdr   rpdwvvdqvfdlfvnldatdeqldfpi
+  contig_2_pilon:349676-351499|-  84 EVERVMSMVDSVLLVVDAFDGPMPQTRFVTKKAFAYGLKPIVVINKVDRpgaRPDWVVDQVFDLFVNLDATDEQLDFPI 162
+                                     ************************************************99999************************** PP
+
+                     9913at91347 148 iyasallgiag.......edltplyeaivd.............qmqisqldynnyvgvigigrikrgkvkpnqqvtii. 205
+                                     +yasal+giag       ed+tply+aivd             qmqisqldyn+yvgvigigrikrgkvkpnqqvtii 
+  contig_2_pilon:349676-351499|- 163 VYASALNGIAGldhedmaEDMTPLYQAIVDhvpapdvdldgpfQMQISQLDYNSYVGVIGIGRIKRGKVKPNQQVTIId 241
+                                     **********8776666679*********877777777888889**********************************6 PP
+
+                     9913at91347 206 ..gktrngkvgkvl...gleri....aeagdiiaitglgelnisdticd...vealpalsvdeptvsmf.svntspfcg 271
+                                       gktrn+kvgkvl   gleri    aeagdi+aitglgelnisdt+cd   vealpalsvdeptvsmf +vntspfcg
+  contig_2_pilon:349676-351499|- 242 seGKTRNAKVGKVLghlGLERIetdlAEAGDIVAITGLGELNISDTVCDtqnVEALPALSVDEPTVSMFfCVNTSPFCG 320
+                                     66699********733369997666689********************855579*************9549******** PP
+
+                     9913at91347 272 kegkyvtsrqildrlkkelvhnvalrveeted...frvsgrgelhlsvlienlrregfelavsrpkvifr.....kqep 342
+                                     kegk+vtsrqildrl+kelvhnvalrveeted   frvsgrgelhlsvlien+rregfelavsrpkvifr     kqep
+  contig_2_pilon:349676-351499|- 321 KEGKFVTSRQILDRLNKELVHNVALRVEETEDadaFRVSGRGELHLSVLIENMRREGFELAVSRPKVIFReidgrKQEP 399
+                                     ******************************987779********************************96444448*** PP
+
+                     9913at91347 343 fenvtldieeqhqgsvl...ger...........kgrvrldy.ipsrgligfrsefltltsgtgllystfshydd.... 402
+                                     +envtld+eeqhqgsv+   ger           kgrvrldy ipsrgligfrsef+t+tsgtgllystfshydd    
+  contig_2_pilon:349676-351499|- 400 YENVTLDVEEQHQGSVMqalGERkgdlknmnpdgKGRVRLDYvIPSRGLIGFRSEFMTMTSGTGLLYSTFSHYDDvrpg 478
+                                     ****************95555663333333333458*****956******************************83333 PP
+
+                     9913at91347 403 .igqrkngvlisngqgkavafalfslqdrgklflghgaevyegqiigihsrsndltvncltgkkltnlrasgtdea... 477
+                                      +gqr+ngvlisngqgkavafalf+lqdrgklflghgaevyegqiigihsrsndltvncltgkkltn+rasgtdea   
+  contig_2_pilon:349676-351499|- 479 eVGQRQNGVLISNGQGKAVAFALFGLQDRGKLFLGHGAEVYEGQIIGIHSRSNDLTVNCLTGKKLTNMRASGTDEAvvl 557
+                                     369************************************************************************9544 PP
+
+                     9913at91347 478 ...tkltleqalefidddelvevtpksirlrkr.ltendrkrakr 518
+                                        +++tleqalefidddelvevtp+sir+rkr ltendr+ra+r
+  contig_2_pilon:349676-351499|- 558 vppIRMTLEQALEFIDDDELVEVTPTSIRIRKRhLTENDRRRANR 602
+                                     44459**************************9769*******997 PP
+
+>> contig_1_pilon:152926-155040|+  contig_1_pilon_152 # 152926 # 155040 # 1 # ID=1_152;partial=00;start_type=ATG;rbs_mot
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   84.3   0.1   2.9e-27   1.7e-24       2     145 ..      11     171 ..      10     187 .. 0.86
+   2 !   42.6   0.0   1.2e-14   7.3e-12     180     358 ..     327     509 ..     309     526 .. 0.74
+   3 ?   -1.9   0.0      0.38   2.2e+02     366     403 ..     652     690 ..     612     701 .. 0.65
+
+  Alignments for each domain:
+  == domain 1  score: 84.3 bits;  conditional E-value: 2.9e-27
+                     9913at91347   2 rniaiiahvdhgkttlvdkllqqsgtferv.........mdsndlekergitilakntaikwd........yrinivdt 63 
+                                     rni i ah+d gktt  +++l  +g+ +++         md  + e+ergiti +  t+  w+        +rini+dt
+  contig_1_pilon:152926-155040|+  11 RNIGISAHIDAGKTTTTERILFYTGVNHKIgevhdgaatMDWMEQEQERGITITSAATTAFWSgmakqyepHRINIIDT 89 
+                                     9********************999988776444555555899999**********999998854444433459****** PP
+
+                     9913at91347  64 pghadfggevervlsmvdsvllvvdaldgpmpqtrfvtkkafayglkpivvinkvdrrpdwvvdqvfdlfvnldatdeq 142
+                                     pgh df  ever + ++d  ++v  a+ g  pq+  v ++a +y++  i  +nk+dr     ++ v ++  +l+a+   
+  contig_1_pilon:152926-155040|+  90 PGHVDFTIEVERSMRVLDGAVMVYCAVGGVQPQSETVWRQANKYKVPRIAFVNKMDRMGANFLKVVNQIKTRLGANPVP 168
+                                     *********************************************************9998888888888888877666 PP
+
+                     9913at91347 143 ldf 145
+                                     l++
+  contig_1_pilon:152926-155040|+ 169 LQL 171
+                                     655 PP
+
+  == domain 2  score: 42.6 bits;  conditional E-value: 1.2e-14
+                     9913at91347 180 nnyvgvigigrikrgkvkpnqqvtiigk...trngkvgkvlgler..i..aeagdiiaitglgelnisdticdvea... 248
+                                     + +vg +   r+  g v++ ++v    k   +r g++ ++ + +r  i   +agdi a  gl+++   dt+cd +a   
+  contig_1_pilon:152926-155040|+ 327 DPFVGNLTFFRVYSGVVNSGDTVLNSVKaarERFGRIVQMHANKReeIkeVRAGDIAAAIGLKDVTTGDTLCDPDApii 405
+                                     66888899999999999998888654440014556666655554422322579********************998333 PP
+
+                     9913at91347 249 lpalsvdeptvsmfsvntspfcgkegkyvtsrqildrlkkelvhnvalrveetedfrvsgrgelhlsvlienlrre.gf 326
+                                     l  ++  ep +s   +   p +  + + +     l rl ke       + ee+++  ++g gelhl +++++++re + 
+  contig_1_pilon:152926-155040|+ 406 LERMEFPEPVIS---IAVEPKTKADQEKM--GLALGRLAKEDPSFRVWTDEESNQTIIAGMGELHLDIIVDRMKREfNV 479
+                                     455556666665...44555554444433..3569******999999999*************************9678 PP
+
+                     9913at91347 327 elavsrpkvifrkqepfenvtldieeqhqgsv 358
+                                     e +v +p+v +r  e + + + d+e +h  + 
+  contig_1_pilon:152926-155040|+ 480 EANVGKPQVAYR--ETIRQKVTDVEGKHAKQS 509
+                                     99*******998..567778889988886554 PP
+
+  == domain 3  score: -1.9 bits;  conditional E-value: 0.38
+                     9913at91347 366 vrld.yipsrgligfrsefltltsgtgllystfshyddi 403
+                                     v+++  +p   + g+ +++ +lt g   +   f +yd+ 
+  contig_1_pilon:152926-155040|+ 652 VKIHaEVPLSEMFGYATQLRSLTKGRASYTMEFLKYDEA 690
+                                     344313677788999999999999999999999999875 PP
+
+>> contig_14_pilon:187659-189458|-  contig_14_pilon_163 # 187659 # 189458 # -1 # ID=6_163;partial=00;start_type=ATG;rbs_
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  109.1   0.1   8.6e-35     5e-32       1     210 [.       4     231 ..       4     249 .. 0.83
+   2 ?   -2.6   0.0      0.63   3.7e+02     306     342 ..     340     377 ..     337     385 .. 0.76
+   3 ?   -2.3   0.1      0.52   3.1e+02     362     442 ..     435     519 ..     415     548 .. 0.69
+
+  Alignments for each domain:
+  == domain 1  score: 109.1 bits;  conditional E-value: 8.6e-35
+                      9913at91347   1 lrniaiiahvdhgkttlvdkllqqsgtf.e.....rvmdsndlekergitilakntaikwd......yrinivdtpgh 66 
+                                      +rn +iiah+dhgk+tl d+++q  g + +     +v+ds dle+ergiti a+  +++++      y++n +dtpgh
+  contig_14_pilon:187659-189458|-   4 IRNFSIIAHIDHGKSTLSDRIIQICGGLsDremeaQVLDSMDLERERGITIKAQSVTLDYKasdgetYQLNFIDTPGH 81 
+                                      69*********************998773322223699*****************999985455555*********** PP
+
+                      9913at91347  67 adfggevervlsmvdsvllvvdaldgpmpqtrfvtkkafayglkpivvinkvd...rrpdwvvdqvfdlfvnldatde 141
+                                       df  ev r l+  +  llvvda +g   qt      a++ +l+ + v+nk+d     p+ v +++ d+ v +datd 
+  contig_14_pilon:187659-189458|-  82 VDFSYEVSRSLAACEGALLVVDAGQGVEAQTLANCYTAMEMDLEVVPVLNKIDlpaADPERVAEEIEDI-VGIDATDA 158
+                                      *****************************************************4444689999999885.89****95 PP
+
+                      9913at91347 142 qldfpiiyasallgiagedl.tplyeaiv....d.....qmqisqldynnyvgvigigrikrgkvkpnqqvtiigktr 209
+                                            + +sa +g+  +d+ + l + i     d     q  i +  ++ny+gv+ + rik+g++++ ++v +++ ++
+  contig_14_pilon:187659-189458|- 159 ------VRCSAKTGVGVQDVlERLVRDIPppegDpegplQALIIDSWFDNYLGVVSLIRIKNGTLRKGDKVKVMSTEQ 230
+                                      ......788999999888852557776642222133322445666679*************************98766 PP
+
+                      9913at91347 210 n 210
+                                      +
+  contig_14_pilon:187659-189458|- 231 T 231
+                                      5 PP
+
+  == domain 2  score: -2.6 bits;  conditional E-value: 0.63
+                      9913at91347 306 vsgrgelhlsvlienlrre.gfelavsrpkvifrkqep 342
+                                          g lh+ ++ e+l re +++l  + p v++  +  
+  contig_14_pilon:187659-189458|- 340 CGFLGLLHMEIIQERLEREyDLDLITTAPTVVYEVETT 377
+                                      5556889*********9985688889999999877654 PP
+
+  == domain 3  score: -2.3 bits;  conditional E-value: 0.52
+                      9913at91347 362 rkgrvrldy.ip.srgligfrsefltltsgtgllystfshyddigqrkngvlisngqgkavafalf..slqdrgklfl 435
+                                      + ++v l y ip +  ++ f   + + + g   l  +f  ++  +  +  vli  ++  a+a   +  + q+rg+ ++
+  contig_14_pilon:187659-189458|- 435 HGNQVALTYeIPmAEVVLDFFDRLKSTSRGYASLDYNFKRFQASDMVRVDVLINGERVDALALITHrgNSQNRGRELV 512
+                                      445555554344134455676677777778888888899999999999999999988888887765336789998888 PP
+
+                      9913at91347 436 ghgaevy 442
+                                      ++ +++ 
+  contig_14_pilon:187659-189458|- 513 EKMKDLI 519
+                                      8776665 PP
+
+>> contig_1_pilon:155111-156295|+  contig_1_pilon_153 # 155111 # 156295 # 1 # ID=1_153;partial=00;start_type=GTG;rbs_mot
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.8   0.0     3e-19   1.8e-16       3     159 ..      14     182 ..      12     191 .. 0.74
+   2 ?    2.7   0.4     0.015       9.1     184     212 ..     225     253 ..     217     284 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 57.8 bits;  conditional E-value: 3e-19
+                     9913at91347   3 niaiiahvdhgkttlvdk...ll.qqsgtfervmdsnd...lekergitilakntaikwdy.rinivdtpghadfggev 73 
+                                     n+  i hvdhgkttl      +l +  g   r +d  d    ek rgiti + +   +    +   vd pghad+  ++
+  contig_1_pilon:155111-156295|+  14 NVGTIGHVDHGKTTLTAAittVLaKTYGGAARAFDQIDnapEEKARGITINTSHVEYDTPTrHYAHVDCPGHADYVKNM 92 
+                                     7889**********96541114415557777776654422269*******9998877665415789************* PP
+
+                     9913at91347  74 ervlsmvdsvllvvdaldgpmpqtrfvtkkafayglkpivv.inkvdrrpdwvvdqvfdlfvn..ldatde.qldfpii 148
+                                         + +d  +lvv a+dgpmpqtr       + g+  i+v +nk d   d  + ++ ++ v+  l+  d    d pi+
+  contig_1_pilon:155111-156295|+  93 ITGAAQMDGAILVVAATDGPMPQTREHILLGRQVGVPYIIVfLNKCDMVDDEELLELVEMEVRelLSQYDFpGDDTPIV 171
+                                     99999********************999999999997765438***999887666666665542122222112356899 PP
+
+                     9913at91347 149 yasallgiage 159
+                                       sal+ + g+
+  contig_1_pilon:155111-156295|+ 172 RGSALKALEGD 182
+                                     99998887776 PP
+
+  == domain 2  score: 2.7 bits;  conditional E-value: 0.015
+                     9913at91347 184 gvigigrikrgkvkpnqqvtiigktrngk 212
+                                     g +  gr++rg +k  ++v i+g +++ k
+  contig_1_pilon:155111-156295|+ 225 GTVVTGRVERGIIKVGEEVEIVGIKETQK 253
+                                     67889****************99877666 PP
+
+>> contig_2_pilon:235121-235816|-  contig_2_pilon_223 # 235121 # 235816 # -1 # ID=12_223;partial=00;start_type=ATG;rbs_m
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.8   0.0   7.6e-20   4.5e-17       3     159 ..      14     182 ..      12     188 .. 0.74
+
+  Alignments for each domain:
+  == domain 1  score: 59.8 bits;  conditional E-value: 7.6e-20
+                     9913at91347   3 niaiiahvdhgkttlvdk...ll.qqsgtfervmdsnd...lekergitilakntaikwdy.rinivdtpghadfggev 73 
+                                     n+  i hvdhgkttl      +l +  g   r +d  d    ek rgiti + +   +    +   vd pghad+  ++
+  contig_2_pilon:235121-235816|-  14 NVGTIGHVDHGKTTLTAAittVLaKTYGGAARAFDQIDnapEEKARGITINTSHVEYDTPTrHYAHVDCPGHADYVKNM 92 
+                                     7889**********96541114415557777776654422269*******9998877665415789************* PP
+
+                     9913at91347  74 ervlsmvdsvllvvdaldgpmpqtrfvtkkafayglkpivv.inkvdrrpdwvvdqvfdlfvn..ldatde.qldfpii 148
+                                         + +d  +lvv a+dgpmpqtr       + g+  i+v +nk d   d  + ++ ++ v+  l+  d    d pi+
+  contig_2_pilon:235121-235816|-  93 ITGAAQMDGAILVVAATDGPMPQTREHILLGRQVGVPYIIVfLNKCDMVDDEELLELVEMEVRelLSQYDFpGDDTPIV 171
+                                     99999********************999999999997765438***999887666666665542122222112356899 PP
+
+                     9913at91347 149 yasallgiage 159
+                                       sal+ + g+
+  contig_2_pilon:235121-235816|- 172 RGSALKALEGD 182
+                                     99999888776 PP
+
+>> contig_1_pilon:308440-311112|+  contig_1_pilon_321 # 308440 # 311112 # 1 # ID=1_321;partial=00;start_type=ATG;rbs_mot
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.6   0.5   6.4e-15   3.7e-12       4     121 ..     394     503 ..     392     558 .. 0.78
+
+  Alignments for each domain:
+  == domain 1  score: 43.6 bits;  conditional E-value: 6.4e-15
+                     9913at91347   4 iaiiahvdhgkttlvdkllqqsgtfervmdsndlekergitilakntaikw.dyrinivdtpghadfggevervlsmvd 81 
+                                     ++i+ hvdhgkt+l+d +        +v       +  git       ++  +  i  +dtpgha f +   r     d
+  contig_1_pilon:308440-311112|+ 394 VTIMGHVDHGKTSLLDYIRST-----KVASG----EAGGITQHIGAYHVETeNGMITFLDTPGHAAFTSMRARGAQATD 463
+                                     6899************87433.....23322....2456775555544544156899********************** PP
+
+                     9913at91347  82 svllvvdaldgpmpqtrfvtkkafayglkpivvinkvdrr 121
+                                      v+lvv a dg mpqt    ++a a g+  +v +nk+d+ 
+  contig_1_pilon:308440-311112|+ 464 IVVLVVAADDGVMPQTIEAIQHAKAAGVPVVVAVNKIDKP 503
+                                     ****************************99********73 PP
+
+>> contig_31_pilon:98238-99323|+  contig_31_pilon_91 # 98238 # 99323 # 1 # ID=22_91;partial=00;start_type=ATG;rbs_motif=
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   27.2   0.1     6e-10   3.5e-07      31     120 ..      81     172 ..      30     217 .. 0.87
+   2 !    4.6   0.0    0.0042       2.5     176     242 ..     257     321 ..     246     355 .. 0.69
+
+  Alignments for each domain:
+  == domain 1  score: 27.2 bits;  conditional E-value: 6e-10
+                    9913at91347  31 vmdsndlekergitilakntaikwd.yrinivdtpghadfggevervlsmvdsvllvvdaldgpmpqtrfvtkkafaygl 109
+                                    ++d  + e+e+giti         +  +  i dtpgh ++  ++    s  +  +l++da +g + qtr  +  +   g+
+  contig_31_pilon:98238-99323|+  81 LVDGLQAEREQGITIDVAYRYFSTEkRKFIIADTPGHEQYTRNMATGASTCELAILLIDARKGVLDQTRRHSFISTLLGI 160
+                                    5788899********77666666550556778*************************************99999999999 PP
+
+                    9913at91347 110 kpivv.inkvdr 120
+                                    k +vv ink+d 
+  contig_31_pilon:98238-99323|+ 161 KHLVVaINKMDL 172
+                                    9977659**995 PP
+
+  == domain 2  score: 4.6 bits;  conditional E-value: 0.0042
+                    9913at91347 176 qldynnyvgvigigrikrgkvkpnqqvtiigktrngkvgkvlgle...riaeagdiiaitglgelnisdt 242
+                                    +ld+  y g +  gr     v+  q+v ++    ++ v+++++++     a ag+ i++   +e++is  
+  contig_31_pilon:98238-99323|+ 257 NLDFRGYAGTLASGR-----VEVGQRVKVLPSGVESNVARIVTFDgdrEEAFAGEAITLVLTDEIDISRG 321
+                                    567777776666555.....55668999999999999999987752226789***************964 PP
+
+>> contig_37_pilon:93755-95599|-  contig_37_pilon_82 # 93755 # 95599 # -1 # ID=27_82;partial=00;start_type=ATG;rbs_motif
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   25.4   0.0   2.1e-09   1.2e-06       5     129 ..       4     125 ..       1     239 [. 0.82
+
+  Alignments for each domain:
+  == domain 1  score: 25.4 bits;  conditional E-value: 2.1e-09
+                    9913at91347   5 aiiahvdhgkttlvdkllqqsgtfervmdsndlekergiti.lakntaikwdyri.nivdtpghadfggevervlsmvds 82 
+                                    +   hvdhgkttl++ +           d    ek+rg+ti l      + d r+   +d pgh  f +++   +  +d 
+  contig_37_pilon:93755-95599|-   4 TTAGHVDHGKTTLLQAITGV--NA----DRLPEEKKRGMTIdLGYAYWPQPDGRVpGFIDVPGHEKFLSNMLAGVGGIDH 77 
+                                    5567********98876533..33....445669*******44444556779998459********************** PP
+
+                    9913at91347  83 vllvvdaldgpmpqtrfvtk.kafayglkpivvinkvdrrpdwvvdqv 129
+                                     llvv + dg m qtr       ++ +    v + k dr  +  vd+v
+  contig_37_pilon:93755-95599|-  78 ALLVVACDDGVMAQTREHLAiLQLTGNPMLTVALTKADRVDEARVDEV 125
+                                    ***************954330333333333456678888777777665 PP
+
+>> contig_38_pilon:214043-214429|-  contig_38_pilon_204 # 214043 # 214429 # -1 # ID=28_204;partial=00;start_type=ATG;rbs
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   20.3   0.0   7.5e-08   4.4e-05       2      67 ..      23     102 ..      22     114 .. 0.73
+
+  Alignments for each domain:
+  == domain 1  score: 20.3 bits;  conditional E-value: 7.5e-08
+                      9913at91347   2 rniaiiahvdhgkttlvdkll......qqsgtfe.......rvmdsndlekergitilakntaikw.dyrinivdtpg 65 
+                                      r  aii+h d gktt+ +k+l      q +gt++          d  ++ek+rgi+i +      + d  +n++dtpg
+  contig_38_pilon:214043-214429|-  23 RTFAIISHPDAGKTTITEKVLlfgqaiQTAGTVKgrgsnqhAKSDWMEMEKQRGISITTSVMQFPYhDCLVNLLDTPG 100
+                                      789*************999864554446778775322111123567799********98877765426679******9 PP
+
+                      9913at91347  66 ha 67 
+                                        
+  contig_38_pilon:214043-214429|- 101 AR 102
+                                      75 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (518 nodes)
+Target sequences:                       5270  (1516550 residues searched)
+Passed MSV filter:                       114  (0.0216319); expected 105.4 (0.02)
+Passed bias filter:                       90  (0.0170778); expected 105.4 (0.02)
+Passed Vit filter:                        15  (0.0028463); expected 5.3 (0.001)
+Passed Fwd filter:                         9  (0.00170778); expected 0.1 (1e-05)
+Initial search space (Z):               5270  [actual number of targets]
+Domain search space  (domZ):               9  [number of targets reported over threshold]
+# CPU time: 0.04u 0.00s 00:00:00.04 Elapsed: 00:00:00.04
+# Mc/sec: 17408.44
+//
+[ok]

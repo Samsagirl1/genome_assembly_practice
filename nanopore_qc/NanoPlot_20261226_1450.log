@@ -1,0 +1,221 @@
+2026-12-26 14:50:32,142 NanoPlot 1.48.0 started with arguments Namespace(threads=4, verbose=False, store=False, raw=False, huge=False, outdir='nanopore_qc/', no_static=False, prefix='', tsv_stats=False, only_report=False, info_in_report=False, include_js='cdn', maxlength=None, minlength=None, drop_outliers=False, downsample=None, loglength=False, percentqual=False, alength=False, minqual=None, runtime_until=None, readtype='1D', barcoded=False, no_supplementary=False, color='#4CB391', colormap='Greens', format=['png'], plots=['kde', 'dot'], legacy=None, listcolors=False, listcolormaps=False, no_N50=False, N50=False, title=None, font_scale=1, dpi=300, hide_stats=False, fastq=['nanopore/SRR12337262_1.fastq.gz'], fasta=None, fastq_rich=None, fastq_minimal=None, summary=None, bam=None, ubam=None, cram=None, pickle=None, feather=None, path='nanopore_qc/')
+2026-12-26 14:50:32,142 Python version is: 3.12.3 | packaged by conda-forge | (main, Apr 15 2024, 18:38:13) [GCC 12.3.0]
+2026-12-26 14:50:32,143 Nanoget: Starting to collect statistics from plain fastq file.
+2026-12-26 14:50:32,143 Nanoget: Decompressing gzipped fastq nanopore/SRR12337262_1.fastq.gz
+2026-12-26 14:50:37,250 Reduced DataFrame memory usage from 3.1382484436035156Mb to 3.1382484436035156Mb
+2026-12-26 14:50:37,250 Nanoget: Gathered all metrics of 205660 reads
+2026-12-26 14:50:37,286 Calculated statistics
+2026-12-26 14:50:37,286 Using sequenced read lengths for plotting.
+2026-12-26 14:50:37,287 NanoPlot:  Valid color #4CB391.
+2026-12-26 14:50:37,288 NanoPlot:  Valid colormap Greens.
+2026-12-26 14:50:37,288 NanoPlot:  Creating length plots for Read length.
+2026-12-26 14:50:37,288 NanoPlot:  Using 205660 reads maximum of 68879bp.
+2026-12-26 14:50:37,419 Using last known good version of chrome
+2026-12-26 14:50:54,862 Chromium init'ed with kwargs {}
+2026-12-26 14:50:54,862 Found chromium path: /home/samsagirl/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-26 14:50:54,863 Temp directory created: /tmp/tmpnjcorvlz.
+2026-12-26 14:50:54,863 Opening browser.
+2026-12-26 14:50:54,863 Temp directory created: /tmp/tmp7ps7t2v4.
+2026-12-26 14:50:54,863 Temporary directory at: /tmp/tmp7ps7t2v4
+2026-12-26 14:50:56,113 Conforming 1 to file:///tmp/tmpnjcorvlz/index.html
+2026-12-26 14:50:57,063 Getting tab from queue (has 1)
+2026-12-26 14:50:57,063 Got 5848
+2026-12-26 14:50:57,128 Reloading tab 5848 before return.
+2026-12-26 14:50:57,410 Putting tab 5848 back (queue size: 0).
+2026-12-26 14:50:57,411 Waiting for all cleanups to finish.
+2026-12-26 14:50:57,411 Exiting Kaleido.
+2026-12-26 14:50:57,411 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:57,411 shutil.rmtree worked.
+2026-12-26 14:50:57,411 Closing browser.
+2026-12-26 14:50:57,412 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:57,412 shutil.rmtree worked.
+2026-12-26 14:50:57,412 Closing browser.
+2026-12-26 14:50:57,412 Cancelling tasks.
+2026-12-26 14:50:57,412 Exiting Kaleido/Choreo.
+2026-12-26 14:50:57,479 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:57,479 shutil.rmtree worked.
+2026-12-26 14:50:57,479 Cancelling tasks.
+2026-12-26 14:50:57,480 Exiting Kaleido/Choreo.
+2026-12-26 14:50:57,536 Saved nanopore_qc/WeightedHistogramReadlength.png as png (dpi=300)
+2026-12-26 14:50:57,551 Using last known good version of chrome
+2026-12-26 14:50:57,553 Chromium init'ed with kwargs {}
+2026-12-26 14:50:57,553 Found chromium path: /home/samsagirl/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-26 14:50:57,553 Temp directory created: /tmp/tmpld0w262e.
+2026-12-26 14:50:57,553 Opening browser.
+2026-12-26 14:50:57,554 Temp directory created: /tmp/tmpxhk24pmb.
+2026-12-26 14:50:57,554 Temporary directory at: /tmp/tmpxhk24pmb
+2026-12-26 14:50:57,702 Conforming 1 to file:///tmp/tmpld0w262e/index.html
+2026-12-26 14:50:59,013 Getting tab from queue (has 1)
+2026-12-26 14:50:59,014 Got 02B9
+2026-12-26 14:50:59,071 Reloading tab 02B9 before return.
+2026-12-26 14:50:59,358 Putting tab 02B9 back (queue size: 0).
+2026-12-26 14:50:59,358 Waiting for all cleanups to finish.
+2026-12-26 14:50:59,358 Exiting Kaleido.
+2026-12-26 14:50:59,358 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:59,358 shutil.rmtree worked.
+2026-12-26 14:50:59,358 Closing browser.
+2026-12-26 14:50:59,360 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:59,360 shutil.rmtree worked.
+2026-12-26 14:50:59,360 Closing browser.
+2026-12-26 14:50:59,360 Cancelling tasks.
+2026-12-26 14:50:59,360 Exiting Kaleido/Choreo.
+2026-12-26 14:50:59,426 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:59,426 shutil.rmtree worked.
+2026-12-26 14:50:59,426 Cancelling tasks.
+2026-12-26 14:50:59,426 Exiting Kaleido/Choreo.
+2026-12-26 14:50:59,481 Saved nanopore_qc/WeightedLogTransformed_HistogramReadlength.png as png (dpi=300)
+2026-12-26 14:50:59,496 Using last known good version of chrome
+2026-12-26 14:50:59,498 Chromium init'ed with kwargs {}
+2026-12-26 14:50:59,498 Found chromium path: /home/samsagirl/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-26 14:50:59,498 Temp directory created: /tmp/tmp4siu9ca5.
+2026-12-26 14:50:59,498 Opening browser.
+2026-12-26 14:50:59,498 Temp directory created: /tmp/tmpd7xzhq2n.
+2026-12-26 14:50:59,498 Temporary directory at: /tmp/tmpd7xzhq2n
+2026-12-26 14:50:59,499 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:59,499 shutil.rmtree worked.
+2026-12-26 14:50:59,499 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:50:59,499 shutil.rmtree worked.
+2026-12-26 14:50:59,655 Conforming 1 to file:///tmp/tmp4siu9ca5/index.html
+2026-12-26 14:51:00,690 Getting tab from queue (has 1)
+2026-12-26 14:51:00,690 Got 4D3C
+2026-12-26 14:51:00,746 Reloading tab 4D3C before return.
+2026-12-26 14:51:01,031 Putting tab 4D3C back (queue size: 0).
+2026-12-26 14:51:01,031 Waiting for all cleanups to finish.
+2026-12-26 14:51:01,031 Exiting Kaleido.
+2026-12-26 14:51:01,032 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:01,032 shutil.rmtree worked.
+2026-12-26 14:51:01,032 Closing browser.
+2026-12-26 14:51:01,033 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:01,033 shutil.rmtree worked.
+2026-12-26 14:51:01,033 Closing browser.
+2026-12-26 14:51:01,033 Cancelling tasks.
+2026-12-26 14:51:01,033 Exiting Kaleido/Choreo.
+2026-12-26 14:51:01,099 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:01,099 shutil.rmtree worked.
+2026-12-26 14:51:01,099 Cancelling tasks.
+2026-12-26 14:51:01,099 Exiting Kaleido/Choreo.
+2026-12-26 14:51:01,145 Saved nanopore_qc/Non_weightedHistogramReadlength.png as png (dpi=300)
+2026-12-26 14:51:01,160 Using last known good version of chrome
+2026-12-26 14:51:01,162 Chromium init'ed with kwargs {}
+2026-12-26 14:51:01,162 Found chromium path: /home/samsagirl/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-26 14:51:01,162 Temp directory created: /tmp/tmpifuskzu8.
+2026-12-26 14:51:01,162 Opening browser.
+2026-12-26 14:51:01,162 Temp directory created: /tmp/tmpdsjzh3fk.
+2026-12-26 14:51:01,162 Temporary directory at: /tmp/tmpdsjzh3fk
+2026-12-26 14:51:01,326 Conforming 1 to file:///tmp/tmpifuskzu8/index.html
+2026-12-26 14:51:02,532 Getting tab from queue (has 1)
+2026-12-26 14:51:02,532 Got 6290
+2026-12-26 14:51:02,591 Reloading tab 6290 before return.
+2026-12-26 14:51:02,876 Putting tab 6290 back (queue size: 0).
+2026-12-26 14:51:02,876 Waiting for all cleanups to finish.
+2026-12-26 14:51:02,876 Exiting Kaleido.
+2026-12-26 14:51:02,876 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:02,876 shutil.rmtree worked.
+2026-12-26 14:51:02,876 Closing browser.
+2026-12-26 14:51:02,877 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:02,877 shutil.rmtree worked.
+2026-12-26 14:51:02,877 Closing browser.
+2026-12-26 14:51:02,877 Cancelling tasks.
+2026-12-26 14:51:02,877 Exiting Kaleido/Choreo.
+2026-12-26 14:51:02,944 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:02,944 shutil.rmtree worked.
+2026-12-26 14:51:02,944 Cancelling tasks.
+2026-12-26 14:51:02,944 Exiting Kaleido/Choreo.
+2026-12-26 14:51:02,998 Saved nanopore_qc/Non_weightedLogTransformed_HistogramReadlength.png as png (dpi=300)
+2026-12-26 14:51:02,998 NanoPlot: Creating yield by minimal length plot for Read length.
+2026-12-26 14:51:03,023 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:03,023 shutil.rmtree worked.
+2026-12-26 14:51:03,112 Using last known good version of chrome
+2026-12-26 14:51:03,114 Chromium init'ed with kwargs {}
+2026-12-26 14:51:03,114 Found chromium path: /home/samsagirl/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-26 14:51:03,114 Temp directory created: /tmp/tmpikd_5ved.
+2026-12-26 14:51:03,114 Opening browser.
+2026-12-26 14:51:03,114 Temp directory created: /tmp/tmpj78mlx1r.
+2026-12-26 14:51:03,114 Temporary directory at: /tmp/tmpj78mlx1r
+2026-12-26 14:51:03,267 Conforming 1 to file:///tmp/tmpikd_5ved/index.html
+2026-12-26 14:51:04,169 Getting tab from queue (has 1)
+2026-12-26 14:51:04,169 Got DCF3
+2026-12-26 14:51:05,120 Reloading tab DCF3 before return.
+2026-12-26 14:51:05,450 Putting tab DCF3 back (queue size: 0).
+2026-12-26 14:51:05,450 Waiting for all cleanups to finish.
+2026-12-26 14:51:05,450 Exiting Kaleido.
+2026-12-26 14:51:05,450 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:05,450 shutil.rmtree worked.
+2026-12-26 14:51:05,451 Closing browser.
+2026-12-26 14:51:05,451 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:05,451 shutil.rmtree worked.
+2026-12-26 14:51:05,451 Closing browser.
+2026-12-26 14:51:05,451 Cancelling tasks.
+2026-12-26 14:51:05,451 Exiting Kaleido/Choreo.
+2026-12-26 14:51:05,517 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:05,517 shutil.rmtree worked.
+2026-12-26 14:51:05,517 Cancelling tasks.
+2026-12-26 14:51:05,517 Exiting Kaleido/Choreo.
+2026-12-26 14:51:05,580 Saved nanopore_qc/Yield_By_Length.png as png (dpi=300)
+2026-12-26 14:51:05,580 Created length plots
+2026-12-26 14:51:05,580 NanoPlot: Creating Read lengths vs Average read quality plots using 205660 reads.
+2026-12-26 14:51:05,600 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:05,600 shutil.rmtree worked.
+2026-12-26 14:51:05,618 Using last known good version of chrome
+2026-12-26 14:51:05,620 Chromium init'ed with kwargs {}
+2026-12-26 14:51:05,620 Found chromium path: /home/samsagirl/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-26 14:51:05,621 Temp directory created: /tmp/tmpj298ia82.
+2026-12-26 14:51:05,621 Opening browser.
+2026-12-26 14:51:05,621 Temp directory created: /tmp/tmphstuql1a.
+2026-12-26 14:51:05,621 Temporary directory at: /tmp/tmphstuql1a
+2026-12-26 14:51:05,787 Conforming 1 to file:///tmp/tmpj298ia82/index.html
+2026-12-26 14:51:06,713 Getting tab from queue (has 1)
+2026-12-26 14:51:06,713 Got A596
+2026-12-26 14:51:07,434 Reloading tab A596 before return.
+2026-12-26 14:51:07,761 Putting tab A596 back (queue size: 0).
+2026-12-26 14:51:07,761 Waiting for all cleanups to finish.
+2026-12-26 14:51:07,761 Exiting Kaleido.
+2026-12-26 14:51:07,761 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:07,761 shutil.rmtree worked.
+2026-12-26 14:51:07,762 Closing browser.
+2026-12-26 14:51:07,763 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:07,763 shutil.rmtree worked.
+2026-12-26 14:51:07,763 Closing browser.
+2026-12-26 14:51:07,763 Cancelling tasks.
+2026-12-26 14:51:07,763 Exiting Kaleido/Choreo.
+2026-12-26 14:51:07,828 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:07,828 shutil.rmtree worked.
+2026-12-26 14:51:07,829 Cancelling tasks.
+2026-12-26 14:51:07,829 Exiting Kaleido/Choreo.
+2026-12-26 14:51:07,889 Saved nanopore_qc/LengthvsQualityScatterPlot_dot.png as png (dpi=300)
+2026-12-26 14:51:07,907 Using last known good version of chrome
+2026-12-26 14:51:07,909 Chromium init'ed with kwargs {}
+2026-12-26 14:51:07,909 Found chromium path: /home/samsagirl/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-26 14:51:07,910 Temp directory created: /tmp/tmpx_3shws4.
+2026-12-26 14:51:07,910 Opening browser.
+2026-12-26 14:51:07,910 Temp directory created: /tmp/tmp0fwfalhb.
+2026-12-26 14:51:07,910 Temporary directory at: /tmp/tmp0fwfalhb
+2026-12-26 14:51:08,067 Conforming 1 to file:///tmp/tmpx_3shws4/index.html
+2026-12-26 14:51:08,951 Getting tab from queue (has 1)
+2026-12-26 14:51:08,951 Got E654
+2026-12-26 14:51:09,288 Reloading tab E654 before return.
+2026-12-26 14:51:09,571 Putting tab E654 back (queue size: 0).
+2026-12-26 14:51:09,571 Waiting for all cleanups to finish.
+2026-12-26 14:51:09,571 Exiting Kaleido.
+2026-12-26 14:51:09,571 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:09,571 shutil.rmtree worked.
+2026-12-26 14:51:09,571 Closing browser.
+2026-12-26 14:51:09,572 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:09,572 shutil.rmtree worked.
+2026-12-26 14:51:09,572 Closing browser.
+2026-12-26 14:51:09,572 Cancelling tasks.
+2026-12-26 14:51:09,572 Exiting Kaleido/Choreo.
+2026-12-26 14:51:09,638 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:09,638 shutil.rmtree worked.
+2026-12-26 14:51:09,638 Cancelling tasks.
+2026-12-26 14:51:09,638 Exiting Kaleido/Choreo.
+2026-12-26 14:51:09,713 Saved nanopore_qc/LengthvsQualityScatterPlot_kde.png as png (dpi=300)
+2026-12-26 14:51:09,713 Created LengthvsQual plot
+2026-12-26 14:51:09,713 Writing html report.
+2026-12-26 14:51:09,718 Finished!
+2026-12-26 14:51:09,747 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:09,747 shutil.rmtree worked.
+2026-12-26 14:51:09,747 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:09,747 shutil.rmtree worked.
+2026-12-26 14:51:09,747 TemporaryDirectory.cleanup() worked.
+2026-12-26 14:51:09,747 shutil.rmtree worked.

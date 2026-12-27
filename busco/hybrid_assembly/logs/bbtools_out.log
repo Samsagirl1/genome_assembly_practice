@@ -1,0 +1,36 @@
+A	C	G	T	N	IUPAC	Other	GC	GC_stdev
+0.2461	0.2522	0.2545	0.2471	0.0000	0.0000	0.0000	0.5068	0.0562
+
+Main genome scaffold total:         	28
+Main genome contig total:           	28
+Main genome scaffold sequence total:	5203258
+Main genome contig sequence total:  	5203258  	0.000% gap
+Main genome scaffold N/L50:         	2/1321690
+Main genome contig N/L50:           	2/1321690
+Main genome scaffold N/L90:         	5/441468
+Main genome contig N/L90:           	5/441468
+Max scaffold length:                	1576112
+Max contig length:                  	1576112
+Number of scaffolds > 50 KB:        	6
+% main genome in scaffolds > 50 KB: 	97.13%
+
+
+Minimum 	Number        	Number        	Total         	Total         	Scaffold
+Scaffold	of            	of            	Scaffold      	Contig        	Contig  
+Length  	Scaffolds     	Contigs       	Length        	Length        	Coverage
+--------	--------------	--------------	--------------	--------------	--------
+    All 	            28	            28	       5203258	       5203258	 100.00%
+    100 	            28	            28	       5203258	       5203258	 100.00%
+    250 	            25	            25	       5202805	       5202805	 100.00%
+    500 	            23	            23	       5202165	       5202165	 100.00%
+   1000 	            19	            19	       5199481	       5199481	 100.00%
+   2500 	            15	            15	       5193891	       5193891	 100.00%
+   5000 	            12	            12	       5183348	       5183348	 100.00%
+  10000 	            11	            11	       5176273	       5176273	 100.00%
+  25000 	             8	             8	       5134009	       5134009	 100.00%
+  50000 	             6	             6	       5053785	       5053785	 100.00%
+ 100000 	             6	             6	       5053785	       5053785	 100.00%
+ 250000 	             5	             5	       4845272	       4845272	 100.00%
+ 500000 	             4	             4	       4403804	       4403804	 100.00%
+1000000 	             2	             2	       2897802	       2897802	 100.00%
+

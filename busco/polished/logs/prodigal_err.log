@@ -1,0 +1,54 @@
+-------------------------------------
+PRODIGAL v2.6.3 [February, 2016]         
+Univ of Tenn / Oak Ridge National Lab
+Doug Hyatt, Loren Hauser, et al.     
+-------------------------------------
+Request:  Single Genome, Phase:  Training
+Reading in the sequence(s) to train...5225984 bp seq created, 50.76 pct GC
+Locating all potential starts and stops...270938 nodes
+Looking for GC bias in different frames...frame bias scores: 1.57 0.20 1.24
+Building initial set of genes to train from...done!
+Creating coding model and scoring nodes...done!
+Examining upstream regions and training starts...done!
+-------------------------------------
+Request:  Single Genome, Phase:  Gene Finding
+Finding genes in sequence #1 (460344 bp)...done!
+Finding genes in sequence #2 (48643 bp)...done!
+Finding genes in sequence #3 (2614 bp)...done!
+Finding genes in sequence #4 (2526 bp)...done!
+Finding genes in sequence #5 (685796 bp)...done!
+Finding genes in sequence #6 (1265290 bp)...done!
+Finding genes in sequence #7 (6434 bp)...done!
+Finding genes in sequence #8 (17755 bp)...done!
+Finding genes in sequence #9 (2317 bp)...done!
+Finding genes in sequence #10 (180299 bp)...done!
+Finding genes in sequence #11 (28145 bp)...done!
+Finding genes in sequence #12 (629028 bp)...done!
+Finding genes in sequence #13 (7739 bp)...done!
+Finding genes in sequence #14 (9582 bp)...done!
+Finding genes in sequence #15 (7749 bp)...done!
+Finding genes in sequence #16 (148492 bp)...done!
+Finding genes in sequence #17 (24472 bp)...done!
+Finding genes in sequence #18 (16881 bp)...done!
+Finding genes in sequence #19 (16027 bp)...done!
+Finding genes in sequence #20 (94905 bp)...done!
+Finding genes in sequence #21 (5464 bp)...done!
+Finding genes in sequence #22 (200905 bp)...done!
+Finding genes in sequence #23 (120051 bp)...done!
+Finding genes in sequence #24 (341680 bp)...done!
+Finding genes in sequence #25 (77375 bp)...done!
+Finding genes in sequence #26 (35410 bp)...done!
+Finding genes in sequence #27 (129593 bp)...done!
+Finding genes in sequence #28 (274795 bp)...done!
+Finding genes in sequence #29 (167578 bp)...done!
+Finding genes in sequence #30 (20032 bp)...done!
+Finding genes in sequence #31 (12895 bp)...done!
+Finding genes in sequence #32 (9089 bp)...done!
+Finding genes in sequence #33 (18499 bp)...done!
+Finding genes in sequence #34 (9037 bp)...done!
+Finding genes in sequence #35 (71806 bp)...done!
+Finding genes in sequence #36 (4294 bp)...done!
+Finding genes in sequence #37 (10716 bp)...done!
+Finding genes in sequence #38 (8371 bp)...done!
+Finding genes in sequence #39 (16869 bp)...done!
+Finding genes in sequence #40 (36007 bp)...done!

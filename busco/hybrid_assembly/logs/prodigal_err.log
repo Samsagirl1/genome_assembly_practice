@@ -1,0 +1,42 @@
+-------------------------------------
+PRODIGAL v2.6.3 [February, 2016]         
+Univ of Tenn / Oak Ridge National Lab
+Doug Hyatt, Loren Hauser, et al.     
+-------------------------------------
+Request:  Single Genome, Phase:  Training
+Reading in the sequence(s) to train...5203594 bp seq created, 50.67 pct GC
+Locating all potential starts and stops...269088 nodes
+Looking for GC bias in different frames...frame bias scores: 1.57 0.19 1.24
+Building initial set of genes to train from...done!
+Creating coding model and scoring nodes...done!
+Examining upstream regions and training starts...done!
+-------------------------------------
+Request:  Single Genome, Phase:  Gene Finding
+Finding genes in sequence #1 (1576112 bp)...done!
+Finding genes in sequence #2 (1321690 bp)...done!
+Finding genes in sequence #3 (956555 bp)...done!
+Finding genes in sequence #4 (549447 bp)...done!
+Finding genes in sequence #5 (441468 bp)...done!
+Finding genes in sequence #6 (208513 bp)...done!
+Finding genes in sequence #7 (45413 bp)...done!
+Finding genes in sequence #8 (34811 bp)...done!
+Finding genes in sequence #9 (16206 bp)...done!
+Finding genes in sequence #10 (14593 bp)...done!
+Finding genes in sequence #11 (11465 bp)...done!
+Finding genes in sequence #12 (7075 bp)...done!
+Finding genes in sequence #13 (4122 bp)...done!
+Finding genes in sequence #14 (3786 bp)...done!
+Finding genes in sequence #15 (2635 bp)...done!
+Finding genes in sequence #16 (1577 bp)...done!
+Finding genes in sequence #17 (1538 bp)...done!
+Finding genes in sequence #18 (1254 bp)...done!
+Finding genes in sequence #19 (1221 bp)...done!
+Finding genes in sequence #20 (949 bp)...done!
+Finding genes in sequence #21 (606 bp)...done!
+Finding genes in sequence #22 (605 bp)...done!
+Finding genes in sequence #23 (524 bp)...done!
+Finding genes in sequence #24 (386 bp)...done!
+Finding genes in sequence #25 (254 bp)...done!
+Finding genes in sequence #26 (165 bp)...done!
+Finding genes in sequence #27 (148 bp)...done!
+Finding genes in sequence #28 (140 bp)...done!
